@@ -24,6 +24,7 @@ AGENTS.md
 .agents/
 .codex/
 
-# Local mirror of the Stanford Encyclopedia of Philosophy: scraper, parsed entries and embeddings.
-# Copyrighted content for private research only; kept wholly out of the repo to avoid ownership issues.
-sep/
+# Local mirror of the Stanford Encyclopedia of Philosophy. The scraper, parser and tests are tracked;
+# the fetched data (raw HTML, parsed entries, embeddings) is copyrighted, for private research only,
+# and never committed.
+sep/data/
