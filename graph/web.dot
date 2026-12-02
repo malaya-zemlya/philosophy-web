@@ -470,6 +470,7 @@ digraph web {
   "concept-level-of-abstraction-conflation" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="level of\nabstraction\nconflation", tooltip="Conflation of levels of abstraction (substituting an analysis at one level of description of consciousness for an analysis at another)", URL="../web/concepts/level-of-abstraction-conflation.md"];
   "concept-llmary" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="llmary", tooltip="LLMary (the language model that never saw token 123)", URL="../web/concepts/llmary.md"];
   "concept-lookup-table-mind" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="lookup table mind", tooltip="Lookup-table mind (\"Blockhead\" / Aunt Bubbles machine)", URL="../web/concepts/lookup-table-mind.md"];
+  "concept-mark-of-the-mental" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="mark of the mental", tooltip="Mark of the mental (a criterion distinguishing mental from physical phenomena)", URL="../web/concepts/mark-of-the-mental.md"];
   "concept-materialism-types" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="materialism types", tooltip="Type-A / Type-B / Type-C materialism (responses to the hard problem)", URL="../web/concepts/materialism-types.md"];
   "concept-mereological-fallacy" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="mereological\nfallacy", tooltip="Mereological fallacy (ascribing to a part of a person what only the whole person does)", URL="../web/concepts/mereological-fallacy.md"];
   "concept-meta-problem-of-consciousness" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="meta problem of\nconsciousness", tooltip="Meta-problem of consciousness (the problem of explaining why we think consciousness is hard to explain)", URL="../web/concepts/meta-problem-of-consciousness.md"];
@@ -1610,6 +1611,10 @@ digraph web {
   "concept-knowledge-argument" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-level-of-abstraction-conflation" -> "concept-neural-correlates-of-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-llmary" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-mark-of-the-mental" -> "concept-first-person-access" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-mark-of-the-mental" -> "concept-intentionality" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-mark-of-the-mental" -> "concept-phenomenal-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-mark-of-the-mental" -> "concept-physical" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-materialism-types" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-mereological-fallacy" -> "concept-neural-correlates-of-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-meta-problem-of-consciousness" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
