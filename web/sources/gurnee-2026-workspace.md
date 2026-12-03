@@ -40,5 +40,5 @@ framing to preserve when citing:
 - The authors note their results are **not relevant** to theories that tie consciousness to
   physical causal structure or biological substrate, since the experiments concern computational
   mechanisms only.
-- A local copy of the paper is saved at `external/gurnee-2026-workspace.html` (text conversion:
-  `external/gurnee-2026-workspace.txt`).
+- A local copy of the paper is saved at `external/ai-and-llms/Verbalizable Representations Form a Global Workspace in Language Models -- Gurnee et al. -- 2026.html` (text conversion:
+  same name, `.txt`).

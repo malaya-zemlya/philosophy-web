@@ -2346,6 +2346,7 @@
   - [claim-minds-are-ingressing-patterns](claims/minds-are-ingressing-patterns.md) --uses_concept-->
   - [claim-no-systematic-overdetermination](claims/no-systematic-overdetermination.md) --uses_concept-->
   - [concept-mathematical-explanation](concepts/mathematical-explanation.md) --uses_concept-->
+  - [concept-metaphysics](concepts/metaphysics.md) --uses_concept-->
   - [concept-pattern-ingression](concepts/pattern-ingression.md) --uses_concept-->
   - [position-anomalous-monism](positions/anomalous-monism.md) --uses_concept-->
   - [position-physicalism](positions/physicalism.md) --uses_concept-->
@@ -2500,6 +2501,9 @@
   - [position-epistemic-externalism](positions/epistemic-externalism.md) --uses_concept-->
 
 ## [concept-emergence](concepts/emergence.md)
+- type: concept | author: generic | status: asserted
+
+## [concept-epistemology](concepts/epistemology.md)
 - type: concept | author: generic | status: asserted
 
 ## [concept-explanatory-gap](concepts/explanatory-gap.md)
@@ -2875,6 +2879,11 @@
 ## [concept-jo-cameron](concepts/jo-cameron.md)
 - type: concept | author: generic | status: asserted
 
+## [concept-knowledge](concepts/knowledge.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [concept-epistemology](concepts/epistemology.md) --uses_concept-->
+
 ## [concept-knowledge-argument](concepts/knowledge-argument.md)
 - type: concept | author: jackson | status: asserted
 - backlinks:
@@ -3018,9 +3027,15 @@
 - backlinks:
   - [position-property-dualism](positions/property-dualism.md) --uses_concept-->
 
+## [concept-metaphysics](concepts/metaphysics.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [concept-ontology](concepts/ontology.md) --uses_concept-->
+
 ## [concept-mind-body-problem](concepts/mind-body-problem.md)
 - type: concept | author: generic | status: asserted
 - backlinks:
+  - [concept-metaphysics](concepts/metaphysics.md) --uses_concept-->
   - [concept-philosophy-of-mind](concepts/philosophy-of-mind.md) --uses_concept-->
   - [question-origin-of-consciousness](questions/origin-of-consciousness.md) --uses_concept-->
 
@@ -3064,6 +3079,11 @@
   - [question-consciousness-reading-machine](questions/consciousness-reading-machine.md) --uses_concept-->
   - [question-empirical-exhaustibility-of-consciousness](questions/empirical-exhaustibility-of-consciousness.md) --uses_concept-->
   - [question-onset-of-consciousness](questions/onset-of-consciousness.md) --uses_concept-->
+
+## [concept-ontology](concepts/ontology.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [concept-metaphysics](concepts/metaphysics.md) --uses_concept-->
 
 ## [concept-order-of-representation](concepts/order-of-representation.md)
 - type: concept | author: generic | status: asserted
@@ -3173,6 +3193,7 @@
   - [claim-physicalism-false-or-empty](claims/physicalism-false-or-empty.md) --uses_concept-->
   - [concept-mark-of-the-mental](concepts/mark-of-the-mental.md) --uses_concept-->
   - [concept-metaphysical-gap](concepts/metaphysical-gap.md) --uses_concept-->
+  - [concept-metaphysics](concepts/metaphysics.md) --uses_concept-->
   - [concept-supervenience](concepts/supervenience.md) --uses_concept-->
 
 ## [concept-postdiction](concepts/postdiction.md)
@@ -3290,6 +3311,7 @@
 - type: concept | author: generic | status: asserted
 - backlinks:
   - [concept-emergence](concepts/emergence.md) --uses_concept-->
+  - [concept-metaphysics](concepts/metaphysics.md) --uses_concept-->
   - [concept-reduction](concepts/reduction.md) --uses_concept-->
   - [position-property-dualism](positions/property-dualism.md) --uses_concept-->
 
@@ -3732,6 +3754,9 @@
 ## [source-aristotle-de-anima](sources/aristotle-de-anima.md)
 - type: source | author: mishka | status: asserted
 
+## [source-aristotle-metaphysics](sources/aristotle-metaphysics.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-armstrong-1968](sources/armstrong-1968.md)
 - type: source | author: mishka | status: asserted
 
@@ -3978,6 +4003,9 @@
 ## [source-conee-1994](sources/conee-1994.md)
 - type: source | author: mishka | status: asserted
 
+## [source-cooper-1990](sources/cooper-1990.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-corbett-2012](sources/corbett-2012.md)
 - type: source | author: mishka | status: asserted
 
@@ -4168,6 +4196,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-gertler-2011](sources/gertler-2011.md)
+- type: source | author: mishka | status: asserted
+
+## [source-gettier-1963](sources/gettier-1963.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-gilbert-lynch-2002](sources/gilbert-lynch-2002.md)
@@ -4656,6 +4687,9 @@
 ## [source-plato-republic](sources/plato-republic.md)
 - type: source | author: mishka | status: asserted
 
+## [source-plato-theaetetus](sources/plato-theaetetus.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-poincare-1908](sources/poincare-1908.md)
 - type: source | author: mishka | status: asserted
 
@@ -4684,6 +4718,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-quine-1940](sources/quine-1940.md)
+- type: source | author: mishka | status: asserted
+
+## [source-quine-1948](sources/quine-1948.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-ramsey-1926](sources/ramsey-1926.md)
@@ -4830,6 +4867,9 @@
 ## [source-sep-dualism](sources/sep-dualism.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-epistemology](sources/sep-epistemology.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-ibn-sina](sources/sep-ibn-sina.md)
 - type: source | author: mishka | status: asserted
 
@@ -4845,10 +4885,16 @@
 ## [source-sep-jaina-philosophy](sources/sep-jaina-philosophy.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-knowledge-analysis](sources/sep-knowledge-analysis.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-mathematics-explanation](sources/sep-mathematics-explanation.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-mental-causation](sources/sep-mental-causation.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-metaphysics](sources/sep-metaphysics.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-mind-indian-buddhism](sources/sep-mind-indian-buddhism.md)
@@ -4858,6 +4904,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-neuroethics](sources/sep-neuroethics.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-ontological-commitment](sources/sep-ontological-commitment.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-panpsychism](sources/sep-panpsychism.md)
@@ -5071,6 +5120,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-wheeler-1990](sources/wheeler-1990.md)
+- type: source | author: mishka | status: asserted
+
+## [source-williamson-2000](sources/williamson-2000.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-williamson-2007](sources/williamson-2007.md)

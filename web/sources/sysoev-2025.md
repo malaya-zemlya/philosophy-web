@@ -15,7 +15,7 @@ in empirical consciousness research, the mereological fallacy and the conflation
 abstraction. Grounds [vertical-and-horizontal-problems-of-consciousness](../concepts/vertical-and-horizontal-problems-of-consciousness.md),
 [level-of-abstraction-conflation](../concepts/level-of-abstraction-conflation.md) and
 [mind-body-problem-inseparable-from-unity-and-binding](../claims/mind-body-problem-inseparable-from-unity-and-binding.md). In Russian. Local copy:
-`external/Сысоев_О_соотношении_проблем_в_философии_сознания.pdf`.
+`external/method-and-introspection/О соотношении проблем в философии сознания -- Сысоев.pdf`.
 
 Reference:
 - Сысоев, М. С. [Sysoev, M. S.] (2025). О соотношении проблем в философии сознания и

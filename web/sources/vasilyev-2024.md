@@ -14,7 +14,7 @@ criterion for such theories, must be refined into *weak direct verifiability*, a
 non-experimental theories of consciousness need not be speculative. Grounds
 [falsifiability-needs-weak-direct-verifiability](../claims/falsifiability-needs-weak-direct-verifiability.md) and
 [armchair-theories-need-not-be-speculative](../claims/armchair-theories-need-not-be-speculative.md). In Russian. Local copy:
-`external/Васильев Эмпирические исследования и кабинетная философия сознания.pdf`.
+`external/method-and-introspection/Эмпирические исследования и кабинетная философия сознания -- Васильев.pdf`.
 
 Reference:
 - Васильев, В. В. [Vasilyev, V. V.] (2024). Эмпирические исследования и кабинетная философия

@@ -99,7 +99,7 @@ The Fable review of the dialogue (16 items) was provisionally **not** accepted.
 - Jackson later recanted: "Postscript on qualia" (1998, *Mind, Method, and Conditionals*) and "Mind
   and illusion" (2003, in O'Hear, ed., *Minds and Persons*), largely because epiphenomenal qualia
   make our knowledge of and talk about them inexplicable. Both are cited in Beaton 2005
-  (`external/text/What RoboDennett Still Doesn't Know -- Beaton -- 2005.txt`); not read directly.
+  (`external/knowledge-argument/What RoboDennett Still Doesn't Know -- Beaton, Michael -- 2005.txt`); not read directly.
 
 ## 5. Bicycle and Paris
 
@@ -137,7 +137,7 @@ Mostly no; the classic debate argued at the level of "new fact or not". Finer-gr
   knowing their names, separating experience from binding.
 - Hume's missing shade; Beaton 2005 on RoboMary.
 - Stuart Armstrong (with Laurent Orseau), "mAIry's room" (LessWrong, 2019): the closest precedent.
-  Now `web/sources/armstrong-2019.md`; archived in `external/` and `external/text/`.
+  Now `web/sources/armstrong-2019.md`; archived in `external/knowledge-argument/`.
 
 What looks new (subject to a proper literature search, e.g. Ludlow, Nagasawa & Stoljar 2004; Alter &
 Walter 2007; predictive processing and Mary): the input/output split derived from one-hot encoding;

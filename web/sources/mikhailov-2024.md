@@ -16,7 +16,7 @@ compares the situation to a biologist trying to fix a radio ([lazebnik-2002](laz
 a missing "engineering level" of probabilistic computational models. Grounds
 [ncc-programme-lacks-causal-hypotheses](../claims/ncc-programme-lacks-causal-hypotheses.md) and
 [consciousness-science-needs-engineering-level](../claims/consciousness-science-needs-engineering-level.md). In Russian. Local copy:
-`external/Михайлов Может ли сознание быть исчерпывающе исследовано методами эмпирических наук.pdf`.
+`external/method-and-introspection/Может ли сознание быть исчерпывающе исследовано методами эмпирических наук -- Михайлов.pdf` (+ `.txt`).
 
 Reference:
 - Михайлов, И. Ф. [Mikhailov, I. F.] (2024). Предметы и методы эмпирических исследований сознания

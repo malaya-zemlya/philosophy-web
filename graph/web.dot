@@ -454,6 +454,7 @@ digraph web {
   "concept-decombination-problem" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="decombination\nproblem", tooltip="Decombination problem for cosmopsychism (how one cosmic subject could ground many individual subjects)", URL="../web/concepts/decombination-problem.md"];
   "concept-dialectical-cogency" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="dialectical\ncogency", tooltip="Dialectical cogency (probative force)", URL="../web/concepts/dialectical-cogency.md"];
   "concept-emergence" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="emergence", tooltip="Emergence (weak and strong)", URL="../web/concepts/emergence.md"];
+  "concept-epistemology" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="epistemology", tooltip="Epistemology", URL="../web/concepts/epistemology.md"];
   "concept-explanatory-gap" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="explanatory gap", tooltip="The explanatory gap between physical processes and conscious experience", URL="../web/concepts/explanatory-gap.md"];
   "concept-extended-consciousness" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="extended\nconsciousness", tooltip="Extended consciousness (the thesis that the physical basis of conscious experience can extend beyond the brain)", URL="../web/concepts/extended-consciousness.md"];
   "concept-extended-mind" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="extended mind", tooltip="Extended mind (the thesis that cognitive processes can extend beyond the brain)", URL="../web/concepts/extended-mind.md"];
@@ -477,6 +478,7 @@ digraph web {
   "concept-introspective-gap-varieties" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="introspective gap\nvarieties", tooltip="Varieties of introspective explanatory gap (ontological / architectural-access / conceptual-translation / training-contamination)", URL="../web/concepts/introspective-gap-varieties.md"];
   "concept-j-space" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="j space", tooltip="The J-space — the subspace of verbalizable representations in a language model", URL="../web/concepts/j-space.md"];
   "concept-jo-cameron" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="jo cameron", tooltip="Jo Cameron — lifelong pain and anxiety insensitivity from FAAH-OUT", URL="../web/concepts/jo-cameron.md"];
+  "concept-knowledge" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="knowledge", tooltip="Knowledge (propositional)", URL="../web/concepts/knowledge.md"];
   "concept-knowledge-argument" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="knowledge argument", tooltip="The Knowledge Argument (Mary the colour scientist)", URL="../web/concepts/knowledge-argument.md"];
   "concept-level-of-abstraction-conflation" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="level of\nabstraction\nconflation", tooltip="Conflation of levels of abstraction (substituting an analysis at one level of description of consciousness for an analysis at another)", URL="../web/concepts/level-of-abstraction-conflation.md"];
   "concept-llmary" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="llmary", tooltip="LLMary (the language model that never saw token 123)", URL="../web/concepts/llmary.md"];
@@ -487,11 +489,13 @@ digraph web {
   "concept-mereological-fallacy" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="mereological\nfallacy", tooltip="Mereological fallacy (ascribing to a part of a person what only the whole person does)", URL="../web/concepts/mereological-fallacy.md"];
   "concept-meta-problem-of-consciousness" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="meta problem of\nconsciousness", tooltip="Meta-problem of consciousness (the problem of explaining why we think consciousness is hard to explain)", URL="../web/concepts/meta-problem-of-consciousness.md"];
   "concept-metaphysical-gap" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="metaphysical gap", tooltip="The metaphysical (ontological) gap between the phenomenal and the physical", URL="../web/concepts/metaphysical-gap.md"];
+  "concept-metaphysics" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="metaphysics", tooltip="Metaphysics", URL="../web/concepts/metaphysics.md"];
   "concept-mind-body-problem" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="mind body problem", tooltip="The mind-body problem", URL="../web/concepts/mind-body-problem.md"];
   "concept-minimal-theory-of-consciousness" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="minimal theory of\nconsciousness", tooltip="Minimal requirements for a theory of consciousness", URL="../web/concepts/minimal-theory-of-consciousness.md"];
   "concept-multiple-realizability" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="multiple\nrealizability", tooltip="Multiple realizability", URL="../web/concepts/multiple-realizability.md"];
   "concept-munchhausen-trilemma" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="munchhausen\ntrilemma", tooltip="The Münchhausen trilemma (Agrippa's regress)", URL="../web/concepts/munchhausen-trilemma.md"];
   "concept-neural-correlates-of-consciousness" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="neural correlates\nof consciousness", tooltip="Neural correlates of consciousness (NCC)", URL="../web/concepts/neural-correlates-of-consciousness.md"];
+  "concept-ontology" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="ontology", tooltip="Ontology", URL="../web/concepts/ontology.md"];
   "concept-order-of-representation" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="order of\nrepresentation", tooltip="First-order vs higher-order mental states", URL="../web/concepts/order-of-representation.md"];
   "concept-pain-asymbolia" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="pain asymbolia", tooltip="Pain asymbolia (pain felt but not minded)", URL="../web/concepts/pain-asymbolia.md"];
   "concept-panpsychism" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="panpsychism", tooltip="Panpsychism", URL="../web/concepts/panpsychism.md"];
@@ -1643,6 +1647,7 @@ digraph web {
   "concept-dialectical-cogency" -> "concept-validity" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-emergence" -> "concept-reduction" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-emergence" -> "concept-supervenience" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-epistemology" -> "concept-knowledge" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-explanatory-gap" -> "concept-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-explanatory-gap" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-extended-consciousness" -> "concept-access-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1676,6 +1681,11 @@ digraph web {
   "concept-metaphysical-gap" -> "concept-materialism-types" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-metaphysical-gap" -> "concept-philosophical-zombie" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-metaphysical-gap" -> "concept-physical" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-metaphysics" -> "concept-causal-closure" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-metaphysics" -> "concept-mind-body-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-metaphysics" -> "concept-ontology" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-metaphysics" -> "concept-physical" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-metaphysics" -> "concept-supervenience" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-mind-body-problem" -> "concept-functionalism" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-mind-body-problem" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-minimal-theory-of-consciousness" -> "concept-access-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1686,6 +1696,7 @@ digraph web {
   "concept-neural-correlates-of-consciousness" -> "concept-access-vs-phenomenal-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-neural-correlates-of-consciousness" -> "concept-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-neural-correlates-of-consciousness" -> "concept-explanatory-gap" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-ontology" -> "concept-metaphysics" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-panpsychism" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-paperclip-maximizer" -> "concept-criterion-gaming" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-paperclip-maximizer" -> "concept-instrumental-convergence" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];

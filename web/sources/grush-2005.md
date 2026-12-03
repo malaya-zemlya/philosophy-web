@@ -18,8 +18,8 @@ Dennett and Kinsbourne's multiple drafts. He also criticizes Rao, Eagleman and S
 fixed-lag smoother as a delayed Cartesian theater (pp. 193–196). The SEP survey refers to the model as
 his *trajectory estimation model*. Cited in [postdiction](../concepts/postdiction.md).
 
-Local copy: the whole volume, `external/COGNITION AND THE BRAIN_ THE PHILOSOPHY AND NEUROSCIENCE.pdf`
-(the chapter is PDF pages 171–218), plus a text extract of the chapter, `external/grush-2005-brain-time.txt`.
+Local copy: the whole volume, `external/perception-time-and-representation/Cognition and the Brain -- Brook, Andrew & Akins, Kathleen (eds.) -- 2005.pdf`
+(the chapter is PDF pages 171–218), plus a text extract of the chapter, `external/perception-time-and-representation/Brain and Time (extract from Cognition and the Brain) -- Grush, Rick -- 2005.txt`.
 
 Reference:
 - Grush, R. (2005). Brain time and phenomenological time. In A. Brook & K. Akins (Eds.), *Cognition

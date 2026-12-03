@@ -15,7 +15,7 @@ qualitative diversity clashes with the qualitative sameness of the physical ingr
 functionalist and "middle-sized structure" (Maxwell) answers and proposes a quantum-mechanical one: a
 conscious subject views its brain through a preferred set of compatible observables, and since quantum
 theory privileges no basis there is no rock-bottom grain for experience to betray. Grounds
-[grain-problem](../concepts/grain-problem.md). A copy is kept in `external/lockwood-1993/`.
+[grain-problem](../concepts/grain-problem.md). A copy is kept in `external/panpsychism-and-combination/` (`The Grain Problem -- Lockwood, Michael -- 1993.pdf`, + `.txt`).
 
 Reference:
 - Lockwood, M. (1993). The grain problem. In H. Robinson (Ed.), *Objections to physicalism*

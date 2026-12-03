@@ -22,7 +22,7 @@ Reference:
 
 framing to preserve when citing:
 - A local copy of the arXiv version is saved at
-  `external/lindsey-introspection-2025/2601.01828v1.pdf` (text conversion: `2601.01828v1.txt`).
+  `external/ai-and-llms/Emergent Introspective Awareness in LLMs -- Lindsey, Jack -- 2025.pdf` (+ `.txt`).
 - The paper **explicitly disclaims** phenomenal readings: "We do not seek to address the question of
   whether AI systems possess human-like self-awareness or subjective experience," and flags that the
   observed capacities "may not have the same philosophical significance they do in humans." So it

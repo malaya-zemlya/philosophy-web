@@ -19,5 +19,5 @@ passage is the first experiential reading of the intrinsic nature that physics l
 Reference:
 - Eddington, A. S. (1928). *The nature of the physical world*. Cambridge University Press.
 
-Local copy: `external/Eddington - The Nature of the Physical World (1928).pdf` (+ `.txt`), from the
+Local copy: `external/mind-body-and-physicalism/The Nature of the Physical World -- Eddington, Arthur -- 1928.pdf` (+ `.txt`), from the
 Internet Archive (`natureofphysical1928eddi`).

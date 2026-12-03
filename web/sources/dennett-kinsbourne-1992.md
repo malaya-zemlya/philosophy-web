@@ -17,7 +17,7 @@ introduces the Orwellian/Stalinesque contrast between revising a record after th
 the input before it reaches consciousness, and argues that at short time scales no fact settles which
 happened. Grounds [time-represented-vs-time-of-representing](../concepts/time-represented-vs-time-of-representing.md) and [postdiction](../concepts/postdiction.md).
 
-Local copy: `external/dennett-kinsbourne-1992-time-and-the-observer.txt` (and `.htm`), from the
+Local copy: `external/perception-time-and-representation/Time and the Observer -- Dennett, Daniel C. & Kinsbourne, Marcel -- 1992.txt` (and `.htm`), from the
 CogPrints archive.
 
 Reference:

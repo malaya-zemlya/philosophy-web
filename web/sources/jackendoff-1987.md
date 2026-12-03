@@ -19,7 +19,7 @@ syntax, conceptual structure, the higher musical hierarchies and the 3-D model u
 statement of Theory VII is on p. 298; ch. 15 adds the *affects* (outer/inner, ego-initiated, meaningful,
 familiar) as the source of the "feel" of experience (Theory VIII, p. 310). Grounds
 [intermediate-level-theory](../positions/intermediate-level-theory.md) and [consciousness-is-intermediate-level](../claims/consciousness-is-intermediate-level.md). A copy and
-its text conversion are kept in `external/` (`jackendoff-1987/`).
+its text conversion are kept in `external/computation-and-cybernetics/` (`Consciousness and the Computational Mind -- Jackendoff, Ray -- 1987.pdf`, + `.txt`).
 
 Reference:
 - Jackendoff, R. (1987). *Consciousness and the computational mind*. MIT Press.

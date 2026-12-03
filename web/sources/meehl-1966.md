@@ -15,7 +15,7 @@ sees green. Meehl argues that a well-confirmed theory could rationally lead him 
 report of his own experience is the thing in error, and that raw-feel statements are normally
 noninferential and indubitable but corrigible and sometimes wrong. He also argues that the identity
 thesis is empirical, since imaginable results of such experiments could tell against it. Cited in
-[consciousness-reading-machine](../questions/consciousness-reading-machine.md). A copy is kept in `external/meehl/`.
+[consciousness-reading-machine](../questions/consciousness-reading-machine.md). A copy is kept in `external/method-and-introspection/` (`The Autocerebroscopist -- Meehl, Paul -- 1966.pdf`, + `.txt`).
 
 Reference:
 - Meehl, P. E. (1966). The compleat autocerebroscopist: A thought-experiment on Professor Feigl's

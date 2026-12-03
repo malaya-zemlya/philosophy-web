@@ -4,6 +4,8 @@ type: chapter
 kind: body
 title: Mind and body
 entries:
+  - concept-metaphysics
+  - concept-ontology
   - concept-mind-body-problem
   - concept-mark-of-the-mental
   - position-dualism
@@ -67,7 +69,8 @@ entries:
       - claim-cognition-belongs-to-matter
 ---
 
-The [mind-body-problem](../../web/concepts/mind-body-problem.md) asks how minds relate to the physical world. This chapter maps the
+The chapter opens with the two general fields its questions belong to, [metaphysics](../../web/concepts/metaphysics.md) and
+[ontology](../../web/concepts/ontology.md), the study of what there is. The [mind-body-problem](../../web/concepts/mind-body-problem.md) asks how minds relate to the physical world. This chapter maps the
 main answers. It begins with the classical opposition between [dualism](../../web/positions/dualism.md), on which mind
 and matter are distinct, and [physicalism](../../web/positions/physicalism.md), on which everything is ultimately physical.
 Dualism divides into substance dualism, with an immaterial soul, and property dualism, with one kind

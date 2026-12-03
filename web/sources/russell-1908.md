@@ -13,7 +13,7 @@ of the set of all sets that are not members of themselves, as arising from "vici
 remedy, the ramified theory of types, which sorts entities and propositions into levels so that
 nothing can be said of a totality to which it belongs. Cited in [content-vehicle-distinction](../concepts/content-vehicle-distinction.md).
 
-Local copy: `external/10_2307_2369948.pdf` (JSTOR scan), with text `external/russell-1908-theory-of-types.txt`.
+Local copy: `external/metaphysics-epistemology-and-logic/Mathematical Logic as Based on the Theory of Types -- Russell, Bertrand -- 1908.pdf` (JSTOR scan), with text `external/metaphysics-epistemology-and-logic/Mathematical Logic as Based on the Theory of Types -- Russell, Bertrand -- 1908.txt`.
 
 Reference:
 - Russell, B. (1908). Mathematical logic as based on the theory of types. *American Journal of

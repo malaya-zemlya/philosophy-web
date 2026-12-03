@@ -16,7 +16,7 @@ panpsychism, surveys the families of solution (emergent, autonomous, identity, a
 panpsychism, phenomenal bonding, panqualityism), and names the reverse difficulty facing
 cosmopsychism the *decomposition problem*, "just as hard as the combination problem." Grounds
 [combination-problem-panpsychism](../concepts/combination-problem-panpsychism.md), [decombination-problem](../concepts/decombination-problem.md), and
-[grain-problem](../concepts/grain-problem.md). A preprint is kept in `external/chalmers-2016/`.
+[grain-problem](../concepts/grain-problem.md). A preprint is kept in `external/panpsychism-and-combination/` (`The Combination Problem for Panpsychism -- Chalmers, David -- 2016.pdf`, + `.txt`).
 
 Reference:
 - Chalmers, D. J. (2016). The combination problem for panpsychism. In G. Brüntrup & L. Jaskolla

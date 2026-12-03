@@ -13,7 +13,7 @@ systems. A candle flame is the canonical merely *self-maintenant* system; a syst
 among activities according to conditions so as to stay self-maintenant is *recursively*
 self-maintenant, with Donald Campbell's bacterium, which swims up a sugar gradient and tumbles when
 headed down one, as the canonical example (p. 555). Cited in [use-criteria-regress](../claims/use-criteria-regress.md).
-Local copy: `external/bickhard-2009-interactivist-model.pdf`.
+Local copy: `external/computation-and-cybernetics/The Interactivist Model -- Bickhard, Mark H. -- 2009.pdf` (+ `.txt`).
 
 Reference:
 - Bickhard, M. H. (2009). The interactivist model. *Synthese*, *166*(3), 547–591.

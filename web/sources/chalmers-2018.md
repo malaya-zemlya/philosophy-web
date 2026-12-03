@@ -16,7 +16,7 @@ explanation threatens to *debunk* the phenomenal beliefs those reports express, 
 work in the report-scepticism cluster ([report-scepticism-proves-too-much](../arguments/report-scepticism-proves-too-much.md)).
 
 Grounds [meta-problem-of-consciousness](../concepts/meta-problem-of-consciousness.md); also cited for its reply to Sytsma & Machery in
-[folk-lack-phenomenal-concept](../claims/folk-lack-phenomenal-concept.md). Local copy: `external/chalmers-2018-meta-problem.pdf`.
+[folk-lack-phenomenal-concept](../claims/folk-lack-phenomenal-concept.md). Local copy: `external/consciousness-and-the-hard-problem/The Meta-Problem of Consciousness -- Chalmers, David -- 2018.pdf` (+ `.txt`).
 
 Reference:
 - Chalmers, D. J. (2018). The meta-problem of consciousness. *Journal of Consciousness Studies*,

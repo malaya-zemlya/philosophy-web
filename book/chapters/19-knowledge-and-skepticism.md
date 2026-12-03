@@ -4,6 +4,8 @@ type: chapter
 kind: body
 title: Knowledge and skepticism
 entries:
+  - concept-epistemology
+  - concept-knowledge
   - question-external-world-knowledge
   - claim-external-world-exists
   - claim-external-world-unprovable-noncircular
@@ -36,7 +38,8 @@ entries:
 ---
 
 Several debates in this book depend on what we can know and how. This chapter collects the
-epistemology they draw on, centred on the oldest skeptical challenge, the
+epistemology they draw on. It opens with an overview of [epistemology](../../web/concepts/epistemology.md) and with the
+concept at its centre, [knowledge](../../web/concepts/knowledge.md), including the Gettier problem. The rest is centred on the oldest skeptical challenge, the
 [problem of the external world](../../web/questions/external-world-knowledge.md). Can we know that a world exists
 beyond our experiences, given that every proof seems to presuppose it? The entries start with G. E.
 Moore's proof ("here is one hand"), the charge that it begs the question, and what dialectical

@@ -13,7 +13,7 @@ flashed in quick succession at nearby places, observers see one spot moving betw
 appears to change gradually along the path, but its colour switches abruptly at about the midpoint.
 The study was prompted by a question from Nelson Goodman. Cited in [postdiction](../concepts/postdiction.md).
 
-Local copy: `external/kolers-vongrunau-1976-shape-color-apparent-motion.pdf`.
+Local copy: `external/perception-time-and-representation/Shape and Color in Apparent Motion -- Kolers, Paul & von Grunau, Michael -- 1976.pdf` (+ `.txt`).
 
 Reference:
 - Kolers, P. A., & von Grünau, M. (1976). Shape and color in apparent motion. *Vision Research*,

@@ -18,8 +18,8 @@ Kinsbourne, she criticizes Gareth Evans's assumption that representing simultane
 simultaneous elements, and that pulsing must be represented by something pulsing (p. 259). Later
 sections treat constancy and sameness. Cited in [content-vehicle-distinction](../concepts/content-vehicle-distinction.md).
 
-Local copy: the whole volume, `external/Spatial representation _ problems in philosophy.pdf` (the chapter
-is PDF pages 272–284), plus a text extract of the chapter, `external/millikan-1993-content-and-vehicle.txt`.
+Local copy: the whole volume, `external/perception-time-and-representation/Spatial Representation -- Eilan, McCarthy & Brewer (eds.) -- 1993.pdf` (the chapter
+is PDF pages 272–284), plus a text extract of the chapter, `external/perception-time-and-representation/Content and Vehicle (extract from Spatial Representation) -- Millikan, Ruth -- 1993.txt`.
 
 Reference:
 - Millikan, R. G. (1993). Content and vehicle. In N. Eilan, R. McCarthy, & B. Brewer (Eds.),

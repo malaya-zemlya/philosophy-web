@@ -66,7 +66,7 @@ recruited for a non-physicalist argument: the developmental biologist Michael Le
 ([mathematics-breaks-closure](../arguments/mathematics-breaks-closure.md)), and models the mind on such causally active patterns
 ([pattern-ingression](pattern-ingression.md)). Whether the cases support that use turns on whether "explains" can
 be read as "causes" ([explanation-not-causation](../arguments/explanation-not-causation.md)). The survey of Mancosu, Poggiolesi and
-Pincock ([sep-mathematics-explanation](../sources/sep-mathematics-explanation.md)) maps the wider literature.
+Pincock ([Mancosu et al., 2023](../sources/sep-mathematics-explanation.md)) maps the wider literature.
 
 ### In plain terms
 

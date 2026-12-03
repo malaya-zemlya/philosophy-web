@@ -15,7 +15,7 @@ never falls, the answer "because 641 is prime" explains better than any account 
 dominoes. Hofstadter holds that physics alone settles every fall, yet counts the primality as a cause,
 as a gas's temperature is a cause of its pressure, and extends the point to thoughts and the self in
 the brain; chapter 12 develops this as *downward causality*. Cited in
-[dispensability-of-mental-causes](../questions/dispensability-of-mental-causes.md). An EPUB copy is kept in `external/`.
+[dispensability-of-mental-causes](../questions/dispensability-of-mental-causes.md). An EPUB copy is kept in `external/computation-and-cybernetics/` (`I Am a Strange Loop -- Hofstadter, Douglas R. -- 2007.epub`, + `.txt`).
 
 Reference:
 - Hofstadter, D. R. (2007). *I am a strange loop*. Basic Books.

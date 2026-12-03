@@ -15,7 +15,7 @@ thesis* that, necessarily, a subject's simultaneous conscious states are so subs
 the thesis against hypnosis, anosognosia, schizophrenia, multiplicity and the split-brain syndrome,
 for which Bayne defends a *switch model* (consciousness alternating between the hemispheres, after
 Jerre Levy). Chapter 10 relates unity to feature binding. Cited in [unity-of-consciousness](../concepts/unity-of-consciousness.md)
-and [binding-problem](../concepts/binding-problem.md). A copy is kept in `external/`.
+and [binding-problem](../concepts/binding-problem.md). A copy is kept in `external/unity-of-consciousness/` (`The Unity of Consciousness -- Bayne, Tim -- 2010.pdf`, + `.txt`).
 
 Reference:
 - Bayne, T. (2010). *The unity of consciousness*. Oxford University Press.
