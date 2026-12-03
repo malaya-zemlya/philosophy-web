@@ -37,6 +37,19 @@ entries:
   - position-anomalous-monism:
       - claim-no-strict-psychophysical-laws
   - concept-emergence
+  - concept-mathematical-explanation
+  - claim-mathematical-explanation-is-non-causal
+  - concept-pattern-ingression
+  - argument-mathematics-breaks-closure:
+      - claim-mathematical-facts-physics-independent
+      - claim-mathematical-facts-cause-physical-outcomes
+  - claim-mathematics-breaches-causal-closure
+  - argument-ingressing-minds:
+      - claim-mind-body-as-mathematics-physics
+      - claim-minds-are-ingressing-patterns
+  - argument-explanation-not-causation
+  - argument-ingressing-pattern-dilemma:
+      - claim-ingressing-pattern-idle-or-realized
   - position-eliminative-materialism:
       - claim-folk-psychology-is-false-theory
   - position-biological-naturalism:
@@ -71,6 +84,7 @@ physics.
 
 The rest of the chapter surveys the positions themselves. It first sets out what reduction is and
 why multiple realizability led many physicalists to give it up, then covers identity theory, anomalous monism, emergence,
-eliminativism, biological naturalism, epiphenomenalism, idealism and the neutral and dual-aspect
+Levin's attempt to model minds on mathematical patterns that act on matter (and the objection that
+mathematics explains without causing), eliminativism, biological naturalism, epiphenomenalism, idealism and the neutral and dual-aspect
 monisms. It ends with two non-Western systems, the Buddhist Yogācāra and the dualism of Sāṃkhya-Yoga.
 Panpsychism and Russellian monism belong to the same map but get their own chapter later.

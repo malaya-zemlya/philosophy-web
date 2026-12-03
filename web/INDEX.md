@@ -187,6 +187,9 @@
 ## [argument-exclusion-generalizes](arguments/exclusion-generalizes.md)
 - type: argument | author: block | status: asserted
 
+## [argument-explanation-not-causation](arguments/explanation-not-causation.md)
+- type: argument | author: mishka | status: asserted
+
 ## [argument-explanatory-gap](arguments/explanatory-gap.md)
 - type: argument | author: mishka | status: asserted
 - backlinks:
@@ -257,6 +260,14 @@
 
 ## [argument-indexical-reply](arguments/indexical-reply.md)
 - type: argument | author: perry | status: asserted
+
+## [argument-ingressing-minds](arguments/ingressing-minds.md)
+- type: argument | author: levin | status: contested
+- backlinks:
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --attacks-->
+
+## [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md)
+- type: argument | author: mishka | status: asserted
 
 ## [argument-intrinsic-nature](arguments/intrinsic-nature.md)
 - type: argument | author: seager | status: asserted
@@ -372,6 +383,11 @@
 
 ## [argument-mary-scope-reply](arguments/mary-scope-reply.md)
 - type: argument | author: horgan | status: asserted
+
+## [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md)
+- type: argument | author: levin | status: contested
+- backlinks:
+  - [argument-explanation-not-causation](arguments/explanation-not-causation.md) --attacks-->
 
 ## [argument-modal-rationalism](arguments/modal-rationalism.md)
 - type: argument | author: chalmers | status: asserted
@@ -1246,6 +1262,11 @@
 ## [claim-incentives-require-alternatives](claims/incentives-require-alternatives.md)
 - type: claim | author: mishka | status: asserted
 
+## [claim-ingressing-pattern-idle-or-realized](claims/ingressing-pattern-idle-or-realized.md)
+- type: claim | author: mishka | status: asserted
+- backlinks:
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --concludes-->
+
 ## [claim-inherited-consciousness-talk-not-evidence](claims/inherited-consciousness-talk-not-evidence.md)
 - type: claim | author: moody | status: asserted
 - backlinks:
@@ -1514,6 +1535,30 @@
   - [argument-knowledge-argument](arguments/knowledge-argument.md) --premise-->
   - [argument-mary-misimagined](arguments/mary-misimagined.md) --attacks-->
 
+## [claim-mathematical-explanation-is-non-causal](claims/mathematical-explanation-is-non-causal.md)
+- type: claim | author: lange | status: asserted
+- backlinks:
+  - [argument-explanation-not-causation](arguments/explanation-not-causation.md) --premise-->
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --premise-->
+
+## [claim-mathematical-facts-cause-physical-outcomes](claims/mathematical-facts-cause-physical-outcomes.md)
+- type: claim | author: levin | status: contested
+- backlinks:
+  - [argument-explanation-not-causation](arguments/explanation-not-causation.md) --attacks-->
+  - [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md) --premise-->
+
+## [claim-mathematical-facts-physics-independent](claims/mathematical-facts-physics-independent.md)
+- type: claim | author: levin | status: asserted
+- backlinks:
+  - [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md) --premise-->
+
+## [claim-mathematics-breaches-causal-closure](claims/mathematics-breaches-causal-closure.md)
+- type: claim | author: levin | status: contested
+- backlinks:
+  - [argument-explanation-not-causation](arguments/explanation-not-causation.md) --attacks-->
+  - [argument-ingressing-minds](arguments/ingressing-minds.md) --premise-->
+  - [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md) --concludes-->
+
 ## [claim-meaning-constituted-by-dispositions](claims/meaning-constituted-by-dispositions.md)
 - type: claim | author: generic | status: asserted
 - backlinks:
@@ -1523,6 +1568,7 @@
 - type: claim | author: list | status: asserted
 - backlinks:
   - [argument-exclusion-generalizes](arguments/exclusion-generalizes.md) --supports-->
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --premise-->
 
 ## [claim-mental-events-have-physical-effects](claims/mental-events-have-physical-effects.md)
 - type: claim | author: generic | status: asserted
@@ -1565,6 +1611,12 @@
   - [argument-subjects-can-combine](arguments/subjects-can-combine.md) --attacks-->
   - [position-panqualityism](positions/panqualityism.md) --commits_to-->
 
+## [claim-mind-body-as-mathematics-physics](claims/mind-body-as-mathematics-physics.md)
+- type: claim | author: levin | status: contested
+- backlinks:
+  - [argument-ingressing-minds](arguments/ingressing-minds.md) --premise-->
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --attacks-->
+
 ## [claim-mind-body-problem-inseparable-from-unity-and-binding](claims/mind-body-problem-inseparable-from-unity-and-binding.md)
 - type: claim | author: sysoev | status: asserted
 
@@ -1572,6 +1624,12 @@
 - type: claim | author: mishka | status: asserted
 - backlinks:
   - [argument-lookup-table-combinatorial-impossibility](arguments/lookup-table-combinatorial-impossibility.md) --premise-->
+
+## [claim-minds-are-ingressing-patterns](claims/minds-are-ingressing-patterns.md)
+- type: claim | author: levin | status: contested
+- backlinks:
+  - [argument-ingressing-minds](arguments/ingressing-minds.md) --concludes-->
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --attacks-->
 
 ## [claim-minds-have-semantics](claims/minds-have-semantics.md)
 - type: claim | author: searle | status: asserted
@@ -2277,10 +2335,18 @@
   - [argument-causal-argument-for-physicalism](arguments/causal-argument-for-physicalism.md) --uses_concept-->
   - [argument-causal-exclusion](arguments/causal-exclusion.md) --uses_concept-->
   - [argument-exclusion-generalizes](arguments/exclusion-generalizes.md) --uses_concept-->
+  - [argument-explanation-not-causation](arguments/explanation-not-causation.md) --uses_concept-->
+  - [argument-ingressing-minds](arguments/ingressing-minds.md) --uses_concept-->
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --uses_concept-->
+  - [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md) --uses_concept-->
   - [claim-irreducible-mental-causally-excluded](claims/irreducible-mental-causally-excluded.md) --uses_concept-->
+  - [claim-mathematics-breaches-causal-closure](claims/mathematics-breaches-causal-closure.md) --uses_concept-->
   - [claim-mental-causes-are-difference-makers](claims/mental-causes-are-difference-makers.md) --uses_concept-->
   - [claim-mental-is-physical](claims/mental-is-physical.md) --uses_concept-->
+  - [claim-minds-are-ingressing-patterns](claims/minds-are-ingressing-patterns.md) --uses_concept-->
   - [claim-no-systematic-overdetermination](claims/no-systematic-overdetermination.md) --uses_concept-->
+  - [concept-mathematical-explanation](concepts/mathematical-explanation.md) --uses_concept-->
+  - [concept-pattern-ingression](concepts/pattern-ingression.md) --uses_concept-->
   - [position-anomalous-monism](positions/anomalous-monism.md) --uses_concept-->
   - [position-physicalism](positions/physicalism.md) --uses_concept-->
   - [position-substance-dualism](positions/substance-dualism.md) --uses_concept-->
@@ -2505,6 +2571,7 @@
   - [argument-fading-qualia](arguments/fading-qualia.md) --uses_concept-->
   - [argument-gap-deflated-by-phenomenal-concepts](arguments/gap-deflated-by-phenomenal-concepts.md) --presupposes-->
   - [argument-gap-deflated-by-phenomenal-concepts](arguments/gap-deflated-by-phenomenal-concepts.md) --uses_concept-->
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --uses_concept-->
   - [argument-isomorphic-feedforward-zombie](arguments/isomorphic-feedforward-zombie.md) --uses_concept-->
   - [argument-lookup-table-objection](arguments/lookup-table-objection.md) --uses_concept-->
   - [argument-olympia](arguments/olympia.md) --uses_concept-->
@@ -2523,6 +2590,7 @@
   - [claim-functionalism-owes-decomposition-invariant](claims/functionalism-owes-decomposition-invariant.md) --uses_concept-->
   - [claim-illusionism-is-negative-thesis](claims/illusionism-is-negative-thesis.md) --uses_concept-->
   - [claim-implementation-requires-counterfactual-structure](claims/implementation-requires-counterfactual-structure.md) --uses_concept-->
+  - [claim-ingressing-pattern-idle-or-realized](claims/ingressing-pattern-idle-or-realized.md) --uses_concept-->
   - [claim-llm-has-mental-states](claims/llm-has-mental-states.md) --uses_concept-->
   - [claim-organisational-grain-faces-own-grain-dilemma](claims/organisational-grain-faces-own-grain-dilemma.md) --uses_concept-->
   - [claim-organizational-invariance](claims/organizational-invariance.md) --uses_concept-->
@@ -2926,6 +2994,17 @@
   - [position-type-c-materialism](positions/type-c-materialism.md) --uses_concept-->
   - [position-type-identity](positions/type-identity.md) --uses_concept-->
 
+## [concept-mathematical-explanation](concepts/mathematical-explanation.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [argument-explanation-not-causation](arguments/explanation-not-causation.md) --uses_concept-->
+  - [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md) --uses_concept-->
+  - [claim-mathematical-explanation-is-non-causal](claims/mathematical-explanation-is-non-causal.md) --uses_concept-->
+  - [claim-mathematical-facts-cause-physical-outcomes](claims/mathematical-facts-cause-physical-outcomes.md) --uses_concept-->
+  - [claim-mathematical-facts-physics-independent](claims/mathematical-facts-physics-independent.md) --uses_concept-->
+  - [claim-mathematics-breaches-causal-closure](claims/mathematics-breaches-causal-closure.md) --uses_concept-->
+  - [concept-pattern-ingression](concepts/pattern-ingression.md) --uses_concept-->
+
 ## [concept-mereological-fallacy](concepts/mereological-fallacy.md)
 - type: concept | author: bennett | status: asserted
 
@@ -2953,6 +3032,9 @@
 ## [concept-multiple-realizability](concepts/multiple-realizability.md)
 - type: concept | author: putnam | status: asserted
 - backlinks:
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --uses_concept-->
+  - [claim-ingressing-pattern-idle-or-realized](claims/ingressing-pattern-idle-or-realized.md) --uses_concept-->
+  - [concept-pattern-ingression](concepts/pattern-ingression.md) --uses_concept-->
   - [concept-reduction](concepts/reduction.md) --uses_concept-->
 
 ## [concept-munchhausen-trilemma](concepts/munchhausen-trilemma.md)
@@ -3028,6 +3110,15 @@
   - [concept-meta-problem-of-consciousness](concepts/meta-problem-of-consciousness.md) --uses_concept-->
   - [concept-minimal-theory-of-consciousness](concepts/minimal-theory-of-consciousness.md) --uses_concept-->
 
+## [concept-pattern-ingression](concepts/pattern-ingression.md)
+- type: concept | author: levin | status: contested
+- backlinks:
+  - [argument-ingressing-minds](arguments/ingressing-minds.md) --uses_concept-->
+  - [argument-ingressing-pattern-dilemma](arguments/ingressing-pattern-dilemma.md) --uses_concept-->
+  - [claim-ingressing-pattern-idle-or-realized](claims/ingressing-pattern-idle-or-realized.md) --uses_concept-->
+  - [claim-mind-body-as-mathematics-physics](claims/mind-body-as-mathematics-physics.md) --uses_concept-->
+  - [claim-minds-are-ingressing-patterns](claims/minds-are-ingressing-patterns.md) --uses_concept-->
+
 ## [concept-perfect-actor](concepts/perfect-actor.md)
 - type: concept | author: putnam | status: asserted
 - backlinks:
@@ -3078,6 +3169,7 @@
   - [argument-no-fundamental-mentality-reply](arguments/no-fundamental-mentality-reply.md) --uses_concept-->
   - [claim-current-physics-incomplete](claims/current-physics-incomplete.md) --uses_concept-->
   - [claim-future-physics-unspecifiable](claims/future-physics-unspecifiable.md) --uses_concept-->
+  - [claim-mathematical-facts-physics-independent](claims/mathematical-facts-physics-independent.md) --uses_concept-->
   - [claim-physicalism-false-or-empty](claims/physicalism-false-or-empty.md) --uses_concept-->
   - [concept-mark-of-the-mental](concepts/mark-of-the-mental.md) --uses_concept-->
   - [concept-metaphysical-gap](concepts/metaphysical-gap.md) --uses_concept-->
@@ -3532,6 +3624,7 @@
 - backlinks:
   - [claim-mental-causes-are-difference-makers](claims/mental-causes-are-difference-makers.md) --answers-->
   - [claim-mental-is-physical](claims/mental-is-physical.md) --answers-->
+  - [claim-minds-are-ingressing-patterns](claims/minds-are-ingressing-patterns.md) --answers-->
   - [position-anomalous-monism](positions/anomalous-monism.md) --answers-->
   - [position-epiphenomenalism](positions/epiphenomenalism.md) --answers-->
   - [position-property-dualism](positions/property-dualism.md) --answers-->
@@ -3661,6 +3754,12 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-baker-2000](sources/baker-2000.md)
+- type: source | author: mishka | status: asserted
+
+## [source-baker-2005](sources/baker-2005.md)
+- type: source | author: mishka | status: asserted
+
+## [source-baron-colyvan-ripley-2017](sources/baron-colyvan-ripley-2017.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-bayne-2010](sources/bayne-2010.md)
@@ -4299,6 +4398,9 @@
 ## [source-landauer-1961](sources/landauer-1961.md)
 - type: source | author: mishka | status: asserted
 
+## [source-lange-2017](sources/lange-2017.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-lazebnik-2002](sources/lazebnik-2002.md)
 - type: source | author: mishka | status: asserted
 
@@ -4321,6 +4423,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-lerdahl-jackendoff-1983](sources/lerdahl-jackendoff-1983.md)
+- type: source | author: mishka | status: asserted
+
+## [source-levin-2026](sources/levin-2026.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-levine-1983](sources/levine-1983.md)
@@ -4738,6 +4843,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-jaina-philosophy](sources/sep-jaina-philosophy.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-mathematics-explanation](sources/sep-mathematics-explanation.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-mental-causation](sources/sep-mental-causation.md)
