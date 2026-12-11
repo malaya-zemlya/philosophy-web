@@ -516,6 +516,8 @@ digraph web {
   "concept-physical" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="physical", tooltip="The physical (what it is for something to be physical)", URL="../web/concepts/physical.md"];
   "concept-postdiction" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="postdiction", tooltip="Postdiction (later input shaping how an earlier event is experienced)", URL="../web/concepts/postdiction.md"];
   "concept-primary-intension" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="primary intension", tooltip="Primary intension", URL="../web/concepts/primary-intension.md"];
+  "concept-problem-of-new-theory" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="problem of new\ntheory", tooltip="Problem of new theory (Bayesian confirmation theory)", URL="../web/concepts/problem-of-new-theory.md"];
+  "concept-problem-of-old-evidence" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="problem of old\nevidence", tooltip="Problem of old evidence (Bayesian confirmation theory)", URL="../web/concepts/problem-of-old-evidence.md"];
   "concept-qualia" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="qualia", tooltip="Qualia", URL="../web/concepts/qualia.md"];
   "concept-rationalism" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="rationalism", tooltip="Rationalism (in epistemology)", URL="../web/concepts/rationalism.md"];
   "concept-rationalist-movement" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="rationalist\nmovement", tooltip="Rationalism (the rationalist movement)", URL="../web/concepts/rationalist-movement.md"];
@@ -1742,6 +1744,10 @@ digraph web {
   "concept-postdiction" -> "concept-time-represented-vs-time-of-representing" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-postdiction" -> "concept-unity-of-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-primary-intension" -> "concept-secondary-intension" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-problem-of-new-theory" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-problem-of-new-theory" -> "concept-problem-of-old-evidence" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-problem-of-new-theory" -> "concept-unawareness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-problem-of-old-evidence" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-rationalism" -> "concept-epistemology" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-rationalism" -> "concept-knowledge" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-rationalist-movement" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];

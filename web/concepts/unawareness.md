@@ -46,7 +46,8 @@ moves probability among hypotheses already on the list in the light of evidence.
 adding a hypothesis to the list, and so it is silent at exactly the moments that matter most in the
 growth of knowledge: when a scientist first conceives a new theory, or a learner first acquires a new
 concept ([conditionalization-cannot-model-awareness-growth](../claims/conditionalization-cannot-model-awareness-growth.md)). John Earman
-([1992](../sources/earman-1992.md)) called this the *problem of new theory*.
+([1992](../sources/earman-1992.md)) called this the *problem of new theory*
+([problem-of-new-theory](problem-of-new-theory.md)).
 
 Several responses have been proposed. Abner Shimony ([1970](../sources/shimony-1970.md)) recommended keeping
 some probability for a *catch-all*, the hypothesis that none of the theories yet thought of is right.

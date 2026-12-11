@@ -62,12 +62,13 @@ is infeasible, and real reasoners rely on approximations ([approximate-bayesian-
 *The problem of old evidence*:
 Clark Glymour ([1980](../sources/glymour-1980.md)) observed that evidence already known has probability 1,
 so learning that a theory predicts it cannot raise the theory's probability, yet the long-known orbit of
-Mercury plainly confirmed Einstein's general relativity.
+Mercury plainly confirmed Einstein's general relativity ([problem-of-old-evidence](problem-of-old-evidence.md)).
 
 The deepest problem concerns the space of hypotheses itself. Conditionalization only redistributes
 credence among possibilities already on the list. It has nothing to say about the moment a scientist
 first thinks of a new theory, or a learner first acquires a concept. John Earman
-([1992](../sources/earman-1992.md)) called this the *problem of new theory*. Its general form is the problem
+([1992](../sources/earman-1992.md)) called this the *problem of new theory*
+([problem-of-new-theory](problem-of-new-theory.md)). Its general form is the problem
 of [unknown unknowns](unawareness.md) ([conditionalization-cannot-model-awareness-growth](../claims/conditionalization-cannot-model-awareness-growth.md)).
 
 ### In plain terms
@@ -81,6 +82,8 @@ imagined, the recipe cannot cope ([conditionalization-cannot-model-awareness-gro
 
 ### See also
 
+- [problem-of-old-evidence](problem-of-old-evidence.md) — Glymour's objection that known evidence cannot confirm, and
+  the replies to it.
 - [approximate-bayesian-inference](approximate-bayesian-inference.md) — how reasoners cope when the hypothesis space is
   specified but too large to compute over.
 - [unawareness](unawareness.md) — unknown unknowns: possibilities outside the agent's space of hypotheses,

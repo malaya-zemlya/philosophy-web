@@ -68,6 +68,11 @@ short runs of mixed evidence the discrepancy can go either way.
 
 ### Scope
 
+The difficulty of saying what the catch-all's likelihood is has long been recognized. John Earman
+calls it "troublesome", and notes that comparing only the theories actually proposed avoids it at the
+price of giving up absolute probabilities ([1992](../sources/earman-1992.md), pp. 171–172). The present claim
+is different: even when that likelihood is known, holding it fixed across observations goes wrong.
+
 The claim concerns a catch-all whose likelihood is fixed observation by observation. It does not
 apply to a catch-all given a likelihood over whole sequences of evidence. The "symbolic" catch-all
 likelihood of open-minded Bayesianism ([wenmackers-romeijn-2016](../sources/wenmackers-romeijn-2016.md)) can be read that way, but

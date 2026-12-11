@@ -2328,6 +2328,8 @@
   - [claim-conditionalization-cannot-model-awareness-growth](claims/conditionalization-cannot-model-awareness-growth.md) --uses_concept-->
   - [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md) --uses_concept-->
   - [concept-approximate-bayesian-inference](concepts/approximate-bayesian-inference.md) --uses_concept-->
+  - [concept-problem-of-new-theory](concepts/problem-of-new-theory.md) --uses_concept-->
+  - [concept-problem-of-old-evidence](concepts/problem-of-old-evidence.md) --uses_concept-->
   - [concept-rationalist-movement](concepts/rationalist-movement.md) --uses_concept-->
   - [concept-unawareness](concepts/unawareness.md) --uses_concept-->
 
@@ -3252,6 +3254,14 @@
   - [claim-phenomenal-intensions-coincide](claims/phenomenal-intensions-coincide.md) --uses_concept-->
   - [concept-secondary-intension](concepts/secondary-intension.md) --uses_concept-->
 
+## [concept-problem-of-new-theory](concepts/problem-of-new-theory.md)
+- type: concept | author: earman | status: asserted
+
+## [concept-problem-of-old-evidence](concepts/problem-of-old-evidence.md)
+- type: concept | author: glymour | status: asserted
+- backlinks:
+  - [concept-problem-of-new-theory](concepts/problem-of-new-theory.md) --uses_concept-->
+
 ## [concept-qualia](concepts/qualia.md)
 - type: concept | author: generic | status: asserted
 - backlinks:
@@ -3382,6 +3392,7 @@
   - [claim-conditionalization-cannot-model-awareness-growth](claims/conditionalization-cannot-model-awareness-growth.md) --uses_concept-->
   - [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md) --uses_concept-->
   - [concept-approximate-bayesian-inference](concepts/approximate-bayesian-inference.md) --uses_concept-->
+  - [concept-problem-of-new-theory](concepts/problem-of-new-theory.md) --uses_concept-->
   - [concept-rationalist-movement](concepts/rationalist-movement.md) --uses_concept-->
 
 ## [concept-unity-of-consciousness](concepts/unity-of-consciousness.md)
@@ -4215,6 +4226,9 @@
 ## [source-efron-2011](sources/efron-2011.md)
 - type: source | author: mishka | status: asserted
 
+## [source-einstein-1915](sources/einstein-1915.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-elisabeth-1643](sources/elisabeth-1643.md)
 - type: source | author: mishka | status: asserted
 
@@ -4282,6 +4296,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-ganeri-2012](sources/ganeri-2012.md)
+- type: source | author: mishka | status: asserted
+
+## [source-garber-1983](sources/garber-1983.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-gazzaniga-1970](sources/gazzaniga-1970.md)
@@ -4423,6 +4440,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-hosten-2006](sources/hosten-2006.md)
+- type: source | author: mishka | status: asserted
+
+## [source-howson-1991](sources/howson-1991.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-hume-dialogues](sources/hume-dialogues.md)
@@ -4920,6 +4940,9 @@
 ## [source-ryle-1949](sources/ryle-1949.md)
 - type: source | author: mishka | status: asserted
 
+## [source-salmon-1990](sources/salmon-1990.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-schlick-1939](sources/schlick-1939.md)
 - type: source | author: mishka | status: asserted
 
@@ -4975,6 +4998,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-arabic-islamic-mind](sources/sep-arabic-islamic-mind.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-confirmation](sources/sep-confirmation.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-consciousness](sources/sep-consciousness.md)
@@ -5239,6 +5265,12 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-unger-1999](sources/unger-1999.md)
+- type: source | author: mishka | status: asserted
+
+## [source-van-fraassen-1988](sources/van-fraassen-1988.md)
+- type: source | author: mishka | status: asserted
+
+## [source-van-fraassen-1989](sources/van-fraassen-1989.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-van-inwagen-1978](sources/van-inwagen-1978.md)

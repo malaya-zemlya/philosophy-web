@@ -37,6 +37,8 @@ entries:
       - claim-all-knowledge-is-conjectural
   - position-epistemic-externalism
   - concept-bayesian-inference
+  - concept-problem-of-old-evidence
+  - concept-problem-of-new-theory
   - concept-approximate-bayesian-inference
   - concept-unawareness
   - claim-averaged-catch-all-self-dilution
@@ -60,7 +62,9 @@ Foundationalism, coherentism and infinitism each accept one option. Fallibilism 
 externalism then take some of the force out of the trilemma.
 
 The chapter closes with the leading formal theory of learning from evidence,
-[bayesian-inference](../../web/concepts/bayesian-inference.md), and the approximations that make it feasible when the hypotheses are
+[bayesian-inference](../../web/concepts/bayesian-inference.md), its classic difficulties with evidence already known
+([problem-of-old-evidence](../../web/concepts/problem-of-old-evidence.md)) and with theories not yet conceived
+([problem-of-new-theory](../../web/concepts/problem-of-new-theory.md)), and the approximations that make it feasible when the hypotheses are
 too many to survey ([approximate-bayesian-inference](../../web/concepts/approximate-bayesian-inference.md)). It then turns to the theory's most
 fundamental limit, [unawareness](../../web/concepts/unawareness.md): the possibilities a reasoner has never conceived and so
 cannot weigh, and why even a well-estimated "something else" hypothesis falls behind the evidence

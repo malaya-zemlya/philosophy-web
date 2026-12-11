@@ -17,8 +17,11 @@ conditionalization. Conditionalization moves credence among the hypotheses alrea
 space, in response to evidence that is itself a proposition in that space. Before the new possibility is
 conceived, the agent has no credence in it, no likelihoods for it and no conditional probabilities
 involving it. So there is nothing for the rule to work on. John Earman ([1992](../sources/earman-1992.md))
-gave the classic statement as the *problem of new theory*. When a physics student first learns of
-Einstein's theory, credence shifts away from Newton's, and no conditionalization produces that shift.
+gave the classic statement as the *problem of new theory* ([problem-of-new-theory](../concepts/problem-of-new-theory.md)):
+conditionalizing on the information that a hitherto unarticulated theory has been introduced "is
+literally nonsensical", since it presupposes a prior probability for that theory (pp. 195–196). When a
+physics student first learns of Einstein's theory, credence shifts away from Newton's, and no
+conditionalization produces that shift (Lin, [2022](../sources/sep-epistemology-bayesian.md)).
 
 The claim does not say that the change is irrational or lawless. Other rules may govern it, such as
 keeping the ratios among old possibilities fixed (reverse Bayesianism; Karni & Vierø,

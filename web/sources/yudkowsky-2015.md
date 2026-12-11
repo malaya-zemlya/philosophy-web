@@ -14,6 +14,8 @@ movement, with its pairing of Bayesian probability as the ideal of belief and co
 as the account of how people fall short of it. Grounds [rationalist-movement](../concepts/rationalist-movement.md). Distinct
 from [yudkowsky-2008](yudkowsky-2008.md) (AI as a global risk).
 
+Local copy: `external/bayesianism-and-unawareness/Rationality - From AI to Zombies -- Yudkowsky, Eliezer -- 2015.epub`
+
 Reference:
 - Yudkowsky, E. (2015). *Rationality: From AI to zombies* (R. Bensinger, Ed.). Machine Intelligence
   Research Institute. https://intelligence.org/rationality-ai-zombies/
