@@ -1794,6 +1794,9 @@
   - [argument-causal-argument-for-physicalism](arguments/causal-argument-for-physicalism.md) --premise-->
   - [argument-causal-exclusion](arguments/causal-exclusion.md) --premise-->
 
+## [claim-non-arbitrariness-mark-of-discovery](claims/non-arbitrariness-mark-of-discovery.md)
+- type: claim | author: mishka | status: asserted
+
 ## [claim-nontrivial-applicability-requires-failure-cases](claims/nontrivial-applicability-requires-failure-cases.md)
 - type: claim | author: mishka | status: asserted
 - backlinks:
@@ -3142,6 +3145,11 @@
 ## [concept-mark-of-the-mental](concepts/mark-of-the-mental.md)
 - type: concept | author: generic | status: contested
 
+## [concept-marks-of-reality](concepts/marks-of-reality.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [claim-non-arbitrariness-mark-of-discovery](claims/non-arbitrariness-mark-of-discovery.md) --uses_concept-->
+
 ## [concept-materialism-types](concepts/materialism-types.md)
 - type: concept | author: chalmers | status: asserted
 - backlinks:
@@ -3246,6 +3254,7 @@
 - type: concept | author: generic | status: asserted
 - backlinks:
   - [concept-abstract-object](concepts/abstract-object.md) --uses_concept-->
+  - [concept-marks-of-reality](concepts/marks-of-reality.md) --uses_concept-->
   - [concept-metaphysics](concepts/metaphysics.md) --uses_concept-->
   - [concept-realism-anti-realism](concepts/realism-anti-realism.md) --uses_concept-->
 
@@ -3405,7 +3414,9 @@
 - type: concept | author: generic | status: asserted
 - backlinks:
   - [claim-mathematical-objects-mind-independent](claims/mathematical-objects-mind-independent.md) --uses_concept-->
+  - [claim-non-arbitrariness-mark-of-discovery](claims/non-arbitrariness-mark-of-discovery.md) --uses_concept-->
   - [concept-creativity](concepts/creativity.md) --uses_concept-->
+  - [concept-marks-of-reality](concepts/marks-of-reality.md) --uses_concept-->
   - [position-intuitionism](positions/intuitionism.md) --uses_concept-->
   - [position-mathematical-platonism](positions/mathematical-platonism.md) --uses_concept-->
   - [position-mathematical-social-constructivism](positions/mathematical-social-constructivism.md) --uses_concept-->
@@ -4009,6 +4020,9 @@
 ## [source-augustine-confessions](sources/augustine-confessions.md)
 - type: source | author: mishka | status: asserted
 
+## [source-austin-1962](sources/austin-1962.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-avicenna-de-anima](sources/avicenna-de-anima.md)
 - type: source | author: mishka | status: asserted
 
@@ -4085,6 +4099,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-binder-2024](sources/binder-2024.md)
+- type: source | author: mishka | status: asserted
+
+## [source-bipm-2019](sources/bipm-2019.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-birch-2024](sources/birch-2024.md)
@@ -4223,6 +4240,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-chung-2023](sources/chung-2023.md)
+- type: source | author: mishka | status: asserted
+
+## [source-church-1936](sources/church-1936.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-churchland-1981](sources/churchland-1981.md)
@@ -4375,6 +4395,9 @@
 ## [source-dhariwal-nichol-2021](sources/dhariwal-nichol-2021.md)
 - type: source | author: mishka | status: asserted
 
+## [source-dick-1985](sources/dick-1985.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-doerig-2019](sources/doerig-2019.md)
 - type: source | author: mishka | status: asserted
 
@@ -4525,6 +4548,9 @@
 ## [source-glymour-1980](sources/glymour-1980.md)
 - type: source | author: mishka | status: asserted
 
+## [source-godel-1946](sources/godel-1946.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-godel-1964](sources/godel-1964.md)
 - type: source | author: mishka | status: asserted
 
@@ -4595,6 +4621,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-habib-2019](sources/habib-2019.md)
+- type: source | author: mishka | status: asserted
+
+## [source-hacking-1983](sources/hacking-1983.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-haidt-2001](sources/haidt-2001.md)
@@ -4751,6 +4780,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-kingma-welling-2014](sources/kingma-welling-2014.md)
+- type: source | author: mishka | status: asserted
+
+## [source-kleene-1936](sources/kleene-1936.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-koch-massimini-boly-tononi-2016](sources/koch-massimini-boly-tononi-2016.md)
@@ -4918,6 +4950,9 @@
 ## [source-merrill-sabharwal-2024](sources/merrill-sabharwal-2024.md)
 - type: source | author: mishka | status: asserted
 
+## [source-merton-1961](sources/merton-1961.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-metropolis-1953](sources/metropolis-1953.md)
 - type: source | author: mishka | status: asserted
 
@@ -4931,6 +4966,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-milindapanha](sources/milindapanha.md)
+- type: source | author: mishka | status: asserted
+
+## [source-mill-1865](sources/mill-1865.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-miller-2018](sources/miller-2018.md)
@@ -4996,6 +5034,9 @@
 ## [source-noe-2009](sources/noe-2009.md)
 - type: source | author: mishka | status: asserted
 
+## [source-nozick-2001](sources/nozick-2001.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-olson-1997](sources/olson-1997.md)
 - type: source | author: mishka | status: asserted
 
@@ -5038,6 +5079,9 @@
 ## [source-perez-long-2023](sources/perez-long-2023.md)
 - type: source | author: mishka | status: asserted
 
+## [source-perrin-1916](sources/perrin-1916.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-perry-2001](sources/perry-2001.md)
 - type: source | author: mishka | status: asserted
 
@@ -5057,6 +5101,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-plato-republic](sources/plato-republic.md)
+- type: source | author: mishka | status: asserted
+
+## [source-plato-sophist](sources/plato-sophist.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-plato-theaetetus](sources/plato-theaetetus.md)
@@ -5261,6 +5308,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-creativity](sources/sep-creativity.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-dharmakiirti](sources/sep-dharmakiirti.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-dualism](sources/sep-dualism.md)
@@ -5603,6 +5653,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-wilson-2006](sources/wilson-2006.md)
+- type: source | author: mishka | status: asserted
+
+## [source-wimsatt-1981](sources/wimsatt-1981.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-wittgenstein-1953](sources/wittgenstein-1953.md)

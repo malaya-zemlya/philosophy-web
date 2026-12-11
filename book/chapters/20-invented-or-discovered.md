@@ -5,6 +5,8 @@ kind: body
 title: Invented or discovered?
 entries:
   - concept-realism-anti-realism
+  - concept-marks-of-reality
+  - claim-non-arbitrariness-mark-of-discovery
   - concept-abstract-object
   - question-mathematics-invented-or-discovered
   - position-mathematical-platonism
@@ -40,8 +42,9 @@ entries:
 
 Are the truths of mathematics, ethics, beauty or religion found or made? The same question recurs across
 philosophy, and this chapter introduces it in general before following it through its most developed
-case. It opens with [realism-anti-realism](../../web/concepts/realism-anti-realism.md), the general form of the dispute, and with the
-notion of an [abstract-object](../../web/concepts/abstract-object.md), the kind of thing realists about mathematics believe in.
+case. It opens with [realism-anti-realism](../../web/concepts/realism-anti-realism.md), the general form of the dispute, with
+[marks-of-reality](../../web/concepts/marks-of-reality.md), the signs by which we judge that something is real rather than made,
+and with the notion of an [abstract-object](../../web/concepts/abstract-object.md), the kind of thing realists about mathematics believe in.
 
 The core of the chapter is [mathematics-invented-or-discovered](../../web/questions/mathematics-invented-or-discovered.md). It presents platonism, the view
 that mathematical objects exist independently of us, with the indispensability argument for it, Field's

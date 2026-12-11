@@ -363,6 +363,7 @@ digraph web {
   "claim-no-radical-emergence" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="no radical\nemergence", tooltip="Experience cannot emerge brutely from the wholly non-experiential", URL="../web/claims/no-radical-emergence.md"];
   "claim-no-strict-psychophysical-laws" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="no strict\npsychophysical\nlaws", tooltip="There are no strict laws connecting mental kinds with physical kinds", URL="../web/claims/no-strict-psychophysical-laws.md"];
   "claim-no-systematic-overdetermination" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="no systematic\noverdetermination", tooltip="The physical effects of mental causes are not systematically overdetermined", URL="../web/claims/no-systematic-overdetermination.md"];
+  "claim-non-arbitrariness-mark-of-discovery" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="non arbitrariness\nmark of discovery", tooltip="That a structure can be specified without arbitrary choices is evidence that it is discovered rather than invented", URL="../web/claims/non-arbitrariness-mark-of-discovery.md"];
   "claim-nontrivial-applicability-requires-failure-cases" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="nontrivial\napplicability\nrequires failure\ncases", tooltip="A theoretical concept applies non-trivially to a system only if, under a mapping fixed independently of that system, some possible systems would fail it", URL="../web/claims/nontrivial-applicability-requires-failure-cases.md"];
   "claim-observable-universe-finite-storage" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="observable\nuniverse finite\nstorage", tooltip="The observable universe can store only a bounded, finite amount of information (on the order of 10^120 bits)", URL="../web/claims/observable-universe-finite-storage.md"];
   "claim-omission-is-not-confabulation" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="omission is not\nconfabulation", tooltip="A self-report that omits causally relevant processing is not thereby a confabulation", URL="../web/claims/omission-is-not-confabulation.md"];
@@ -512,6 +513,7 @@ digraph web {
   "concept-llmary" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="llmary", tooltip="LLMary (the language model that never saw token 123)", URL="../web/concepts/llmary.md"];
   "concept-lookup-table-mind" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="lookup table mind", tooltip="Lookup-table mind (\"Blockhead\" / Aunt Bubbles machine)", URL="../web/concepts/lookup-table-mind.md"];
   "concept-mark-of-the-mental" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="mark of the mental", tooltip="Mark of the mental (a criterion distinguishing mental from physical phenomena)", URL="../web/concepts/mark-of-the-mental.md"];
+  "concept-marks-of-reality" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="marks of reality", tooltip="Marks of reality (criteria for judging that something is real)", URL="../web/concepts/marks-of-reality.md"];
   "concept-materialism-types" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="materialism types", tooltip="Type-A / Type-B / Type-C materialism (responses to the hard problem)", URL="../web/concepts/materialism-types.md"];
   "concept-mathematical-explanation" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="mathematical\nexplanation", tooltip="Mathematical explanation of physical phenomena", URL="../web/concepts/mathematical-explanation.md"];
   "concept-mereological-fallacy" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="mereological\nfallacy", tooltip="Mereological fallacy (ascribing to a part of a person what only the whole person does)", URL="../web/concepts/mereological-fallacy.md"];
@@ -1576,6 +1578,8 @@ digraph web {
   "claim-no-constitutive-fact-of-meaning" -> "concept-intentionality" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-no-enduring-self" -> "question-soul" [color="#9e9e9e", style="dotted", arrowhead="onormal", tooltip="answers"];
   "claim-no-systematic-overdetermination" -> "concept-causal-closure" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-non-arbitrariness-mark-of-discovery" -> "concept-marks-of-reality" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-non-arbitrariness-mark-of-discovery" -> "concept-realism-anti-realism" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-omission-is-not-confabulation" -> "concept-access-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-omission-is-not-confabulation" -> "concept-confabulation" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-omission-is-not-confabulation" -> "concept-incubation" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1751,6 +1755,8 @@ digraph web {
   "concept-mark-of-the-mental" -> "concept-intentionality" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-mark-of-the-mental" -> "concept-phenomenal-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-mark-of-the-mental" -> "concept-physical" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-marks-of-reality" -> "concept-ontology" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-marks-of-reality" -> "concept-realism-anti-realism" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-materialism-types" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-mathematical-explanation" -> "concept-causal-closure" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-mereological-fallacy" -> "concept-neural-correlates-of-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];

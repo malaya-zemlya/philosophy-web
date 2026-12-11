@@ -138,6 +138,12 @@ that snow is white)?
 **Creativity.** The question arises about new ideas themselves: does an inventor make something that
 did not exist, or find something that was always possible? ([creativity](creativity.md))
 
+### How the question is decided
+
+In each domain the dispute turns on which *marks of reality* the domain's objects display: persistence
+when no one believes in them, causal power, convergence of independent routes to them, invariance,
+agreement among inquirers, indispensability to explanation ([marks-of-reality](marks-of-reality.md)).
+
 ### Why the question is hard
 
 In every domain, realism best fits the way the discourse *sounds*. Mathematicians speak of discovering
