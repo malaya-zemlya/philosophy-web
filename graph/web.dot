@@ -88,6 +88,7 @@ digraph web {
   "argument-lookup-table-physical-impossibility" [shape="box", style="filled", fillcolor="#eeeeee", color="#888888", label="lookup table\nphysical\nimpossibility", tooltip="The cosmic-size reply — a behaviour-matching lookup table is too large to physically exist", URL="../web/arguments/lookup-table-physical-impossibility.md"];
   "argument-luminous-room" [shape="box", style="filled", fillcolor="#eeeeee", color="#888888", label="luminous room", tooltip="The Luminous Room — Searle's anti-computation intuition is as unreliable as a 19th-century intuition that magnets can't make light", URL="../web/arguments/luminous-room.md"];
   "argument-many-mansions-reply" [shape="box", style="filled", fillcolor="#eeeeee", color="#888888", label="many mansions\nreply", tooltip="The Many Mansions Reply — even if programs fail, some other artificial means could yield a mind", URL="../web/arguments/many-mansions-reply.md"];
+  "argument-mary-awareness-growth" [shape="box", style="filled", fillcolor="#eeeeee", color="#888888", label="mary awareness\ngrowth", tooltip="Mary's release as awareness growth", URL="../web/arguments/mary-awareness-growth.md"];
   "argument-mary-equivocation" [shape="box", style="filled", fillcolor="#eeeeee", color="#888888", label="mary equivocation", tooltip="The equivocation reply — reading Mary's gain as a new fact rather than a new acquaintance begs the question against physicalism", URL="../web/arguments/mary-equivocation.md"];
   "argument-mary-misimagined" [shape="box", style="filled", fillcolor="#eeeeee", color="#888888", label="mary misimagined", tooltip="The Mary intuition misimagines the premise — \"all physical facts\" is quietly read as \"lots of facts\"", URL="../web/arguments/mary-misimagined.md"];
   "argument-mary-omniscience-unrealizable" [shape="box", style="filled", fillcolor="#eeeeee", color="#888888", label="mary omniscience\nunrealizable", tooltip="Mary's complete physical knowledge is unrealizable — an embedded knower cannot encode the total state that contains her", URL="../web/arguments/mary-omniscience-unrealizable.md"];
@@ -172,6 +173,7 @@ digraph web {
   "claim-apriori-anthropomorphism-circular" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="apriori\nanthropomorphism\ncircular", tooltip="Assuming anthropomorphic attributes a priori, independent of substrate, yields circular or uninformative conclusions", URL="../web/claims/apriori-anthropomorphism-circular.md"];
   "claim-armchair-theories-need-not-be-speculative" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="armchair theories\nneed not be\nspeculative", tooltip="A non-experimental theory of consciousness need not be speculative, since it can fix the ontological status of consciousness by conceptual analysis of the principles of folk ontology", URL="../web/claims/armchair-theories-need-not-be-speculative.md"];
   "claim-attention-is-dual-of-will" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="attention is dual\nof will", tooltip="The categorical dual of volition is attention, input-side selection mirroring output-side selection", URL="../web/claims/attention-is-dual-of-will.md"];
+  "claim-averaged-catch-all-self-dilution" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="averaged catch all\nself dilution", tooltip="A catch-all hypothesis updated with a fixed, averaged likelihood cannot accumulate the support that repeated evidence gives to the unknown possibility it contains", URL="../web/claims/averaged-catch-all-self-dilution.md"];
   "claim-behaviour-insufficient-for-mind" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="behaviour\ninsufficient for\nmind", tooltip="Matching the full behavioural profile of a mental state is not sufficient for having that state", URL="../web/claims/behaviour-insufficient-for-mind.md"];
   "claim-binding-is-obstruction-to-product" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="binding is\nobstruction to\nproduct", tooltip="Unified experience is the obstruction to product structure, binding being the failure of consciousness to factorize into independent channels", URL="../web/claims/binding-is-obstruction-to-product.md"];
   "claim-biology-currently-unforgeable" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="biology currently\nunforgeable", tooltip="Biological substrate cannot currently be counterfeited to the standard required to fake suffering", URL="../web/claims/biology-currently-unforgeable.md"];
@@ -193,6 +195,7 @@ digraph web {
   "claim-complete-self-representation-impossible" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="complete self\nrepresentation\nimpossible", tooltip="No finite system can losslessly represent its entire current state within itself", URL="../web/claims/complete-self-representation-impossible.md"];
   "claim-conceivability-entails-possibility" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="conceivability\nentails\npossibility", tooltip="Ideal conceivability entails metaphysical possibility", URL="../web/claims/conceivability-entails-possibility.md"];
   "claim-conceivability-not-sufficient-for-physical-realizability" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="conceivability not\nsufficient for\nphysical\nrealizability", tooltip="Conceivability does not entail physical realizability", URL="../web/claims/conceivability-not-sufficient-for-physical-realizability.md"];
+  "claim-conditionalization-cannot-model-awareness-growth" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="conditionalization\ncannot model\nawareness growth", tooltip="Coming to entertain a previously unconceived possibility cannot be modelled as conditionalization on evidence", URL="../web/claims/conditionalization-cannot-model-awareness-growth.md"];
   "claim-conscious-content-is-product-like" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="conscious content\nis product like", tooltip="The contents of a conscious moment are co-present, structured as a conjunctive product of qualia channels", URL="../web/claims/conscious-content-is-product-like.md"];
   "claim-conscious-inessentialism-false-at-cultural-level" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="conscious\ninessentialism\nfalse at cultural\nlevel", tooltip="Consciousness makes a necessary difference to the behaviour of a speech community, though not necessarily to the behaviour of any individual", URL="../web/claims/conscious-inessentialism-false-at-cultural-level.md"];
   "claim-consciousness-categorical-not-dispositional" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="consciousness\ncategorical not\ndispositional", tooltip="Phenomenal consciousness is categorical, not merely dispositional", URL="../web/claims/consciousness-categorical-not-dispositional.md"];
@@ -307,7 +310,9 @@ digraph web {
   "claim-lookup-table-possible" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="lookup table\npossible", tooltip="A lookup table can reproduce a mind's behavioural profile without any internal causal organisation", URL="../web/claims/lookup-table-possible.md"];
   "claim-lookup-table-size-exponential" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="lookup table size\nexponential", tooltip="A lookup table reproducing behaviour over a context of n tokens from a vocabulary of v requires on the order of v^n entries", URL="../web/claims/lookup-table-size-exponential.md"];
   "claim-mary-analogous-to-llmary" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="mary analogous to\nllmary", tooltip="Mary's first sight of red is relevantly analogous to a language model's first encounter with a token", URL="../web/claims/mary-analogous-to-llmary.md"];
+  "claim-mary-cannot-entertain-phenomenal-red-thoughts" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="mary cannot\nentertain\nphenomenal red\nthoughts", tooltip="Before her release, Mary cannot entertain the thoughts that only a phenomenal concept of seeing red can express", URL="../web/claims/mary-cannot-entertain-phenomenal-red-thoughts.md"];
   "claim-mary-gain-depends-on-prewiring" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="mary gain depends\non prewiring", tooltip="The extent of what Mary learns on first seeing red depends on how much of her colour pathway is fixed independently of colour experience", URL="../web/claims/mary-gain-depends-on-prewiring.md"];
+  "claim-mary-gain-is-awareness-growth" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="mary gain is\nawareness growth", tooltip="What Mary gains on first seeing red is an expansion of the possibilities she can entertain, not an update of her credences on new evidence", URL="../web/claims/mary-gain-is-awareness-growth.md"];
   "claim-mary-gains-abilities-not-facts" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="mary gains\nabilities not\nfacts", tooltip="What Mary acquires on first seeing red is a set of abilities, not knowledge of a new fact", URL="../web/claims/mary-gains-abilities-not-facts.md"];
   "claim-mary-gains-acquaintance" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="mary gains\nacquaintance", tooltip="What Mary acquires on first seeing red is acquaintance with the experience, not knowledge of a new fact", URL="../web/claims/mary-gains-acquaintance.md"];
   "claim-mary-gains-old-fact-new-guise" [shape="box", style="filled,rounded", fillcolor="#cfe0f5", color="#5b8fbf", label="mary gains old\nfact new guise", tooltip="What Mary acquires on first seeing red is a new phenomenal concept of a physical fact she already knew", URL="../web/claims/mary-gains-old-fact-new-guise.md"];
@@ -436,7 +441,9 @@ digraph web {
   "concept-ai-effect" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="ai effect", tooltip="The AI effect", URL="../web/concepts/ai-effect.md"];
   "concept-ai-hard-problem-etiologies" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="ai hard problem\netiologies", tooltip="Etiologies of hard-problem discourse in an AI (where the cause sits)", URL="../web/concepts/ai-hard-problem-etiologies.md"];
   "concept-aoe2-circuits" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="aoe2 circuits", tooltip="Age of Empires II circuits (a trained perceptron built in a videogame)", URL="../web/concepts/aoe2-circuits.md"];
+  "concept-approximate-bayesian-inference" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="approximate\nbayesian inference", tooltip="Approximate Bayesian inference (managing intractable hypothesis spaces)", URL="../web/concepts/approximate-bayesian-inference.md"];
   "concept-basic-belief" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="basic belief", tooltip="Basic (non-inferential) belief", URL="../web/concepts/basic-belief.md"];
+  "concept-bayesian-inference" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="bayesian inference", tooltip="Bayesian inference (Bayesian epistemology)", URL="../web/concepts/bayesian-inference.md"];
   "concept-binding-problem" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="binding problem", tooltip="Binding problem (unity of the percept)", URL="../web/concepts/binding-problem.md"];
   "concept-boundary-problem" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="boundary problem", tooltip="Boundary problem (what fixes the edges of an experiencing subject)", URL="../web/concepts/boundary-problem.md"];
   "concept-categorical-duality" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="categorical\nduality", tooltip="Categorical duality (arrow reversal, products and coproducts)", URL="../web/concepts/categorical-duality.md"];
@@ -510,6 +517,8 @@ digraph web {
   "concept-postdiction" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="postdiction", tooltip="Postdiction (later input shaping how an earlier event is experienced)", URL="../web/concepts/postdiction.md"];
   "concept-primary-intension" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="primary intension", tooltip="Primary intension", URL="../web/concepts/primary-intension.md"];
   "concept-qualia" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="qualia", tooltip="Qualia", URL="../web/concepts/qualia.md"];
+  "concept-rationalism" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="rationalism", tooltip="Rationalism (in epistemology)", URL="../web/concepts/rationalism.md"];
+  "concept-rationalist-movement" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="rationalist\nmovement", tooltip="Rationalism (the rationalist movement)", URL="../web/concepts/rationalist-movement.md"];
   "concept-reduction" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="reduction", tooltip="Reduction (reductive and non-reductive physicalism)", URL="../web/concepts/reduction.md"];
   "concept-rendering-test" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="rendering test", tooltip="Rendering test fixture (every book feature)", URL="../web/test/rendering-test.md"];
   "concept-retorsion" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="retorsion", tooltip="Retorsion (performative self-refutation)", URL="../web/concepts/retorsion.md"];
@@ -525,6 +534,7 @@ digraph web {
   "concept-time-represented-vs-time-of-representing" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="time represented\nvs time of\nrepresenting", tooltip="Time represented versus time of representing (the content/vehicle distinction applied to time)", URL="../web/concepts/time-represented-vs-time-of-representing.md"];
   "concept-transcendental-argument" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="transcendental\nargument", tooltip="Transcendental argument", URL="../web/concepts/transcendental-argument.md"];
   "concept-turing-test" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="turing test", tooltip="The Turing test (the imitation game)", URL="../web/concepts/turing-test.md"];
+  "concept-unawareness" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="unawareness", tooltip="Unknown unknowns (unawareness)", URL="../web/concepts/unawareness.md"];
   "concept-unity-of-consciousness" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="unity of\nconsciousness", tooltip="The unity of consciousness", URL="../web/concepts/unity-of-consciousness.md"];
   "concept-unobservability-in-principle" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="unobservability in\nprinciple", tooltip="Unobservability in principle (intersubjective vs. absolute)", URL="../web/concepts/unobservability-in-principle.md"];
   "concept-validity" [shape="ellipse", style="filled", fillcolor="#e8dff5", color="#9a78c0", label="validity", tooltip="Validity (logical)", URL="../web/concepts/validity.md"];
@@ -990,6 +1000,12 @@ digraph web {
   "argument-many-mansions-reply" -> "argument-chinese-room-derivation" [color="#c62828", penwidth="1.6", tooltip="attacks"];
   "argument-many-mansions-reply" -> "concept-chinese-room" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "argument-many-mansions-reply" -> "concept-strong-weak-ai" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "argument-mary-awareness-growth" -> "claim-conditionalization-cannot-model-awareness-growth" [color="#1565c0", tooltip="premise"];
+  "argument-mary-awareness-growth" -> "claim-mary-cannot-entertain-phenomenal-red-thoughts" [color="#1565c0", tooltip="premise"];
+  "argument-mary-awareness-growth" -> "claim-mary-gain-is-awareness-growth" [color="#222222", penwidth="1.8", tooltip="concludes"];
+  "argument-mary-awareness-growth" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "argument-mary-awareness-growth" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "argument-mary-awareness-growth" -> "concept-unawareness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "argument-mary-equivocation" -> "argument-knowledge-argument" [color="#c62828", penwidth="1.6", tooltip="attacks"];
   "argument-mary-equivocation" -> "argument-knowledge-argument" [color="#757575", style="dashed", tooltip="responds_to"];
   "argument-mary-equivocation" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1292,6 +1308,8 @@ digraph web {
   "claim-armchair-theories-need-not-be-speculative" -> "question-empirical-exhaustibility-of-consciousness" [color="#9e9e9e", style="dotted", arrowhead="onormal", tooltip="answers"];
   "claim-attention-is-dual-of-will" -> "concept-categorical-duality" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-attention-is-dual-of-will" -> "concept-consciousness-freewill-duality" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-averaged-catch-all-self-dilution" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-averaged-catch-all-self-dilution" -> "concept-unawareness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-behaviour-insufficient-for-mind" -> "concept-grain" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-behaviour-insufficient-for-mind" -> "concept-lookup-table-mind" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-binding-is-obstruction-to-product" -> "concept-binding-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1317,6 +1335,8 @@ digraph web {
   "claim-complete-self-representation-impossible" -> "concept-introspective-gap-varieties" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-conceivability-entails-possibility" -> "concept-materialism-types" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-conceivability-not-sufficient-for-physical-realizability" -> "concept-halting-oracle" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-conditionalization-cannot-model-awareness-growth" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-conditionalization-cannot-model-awareness-growth" -> "concept-unawareness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-conscious-content-is-product-like" -> "concept-categorical-duality" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-conscious-content-is-product-like" -> "concept-qualia" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-conscious-inessentialism-false-at-cultural-level" -> "concept-philosophical-zombie" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1455,9 +1475,14 @@ digraph web {
   "claim-lookup-table-size-exponential" -> "concept-lookup-table-mind" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-mary-analogous-to-llmary" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-mary-analogous-to-llmary" -> "concept-llmary" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-mary-cannot-entertain-phenomenal-red-thoughts" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-mary-gain-depends-on-prewiring" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-mary-gain-depends-on-prewiring" -> "concept-llmary" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-mary-gain-depends-on-prewiring" -> "question-what-does-mary-learn" [color="#9e9e9e", style="dotted", arrowhead="onormal", tooltip="answers"];
+  "claim-mary-gain-is-awareness-growth" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-mary-gain-is-awareness-growth" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-mary-gain-is-awareness-growth" -> "concept-unawareness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "claim-mary-gain-is-awareness-growth" -> "question-what-does-mary-learn" [color="#9e9e9e", style="dotted", arrowhead="onormal", tooltip="answers"];
   "claim-mary-gains-abilities-not-facts" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "claim-mary-gains-abilities-not-facts" -> "question-what-does-mary-learn" [color="#9e9e9e", style="dotted", arrowhead="onormal", tooltip="answers"];
   "claim-mary-gains-acquaintance" -> "concept-knowledge-argument" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1627,6 +1652,9 @@ digraph web {
   "concept-ai-hard-problem-etiologies" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-ai-hard-problem-etiologies" -> "concept-introspective-gap-varieties" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-aoe2-circuits" -> "concept-functionalism" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-approximate-bayesian-inference" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-approximate-bayesian-inference" -> "concept-unawareness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-bayesian-inference" -> "concept-epistemology" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-boundary-problem" -> "concept-binding-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-boundary-problem" -> "concept-combination-problem-panpsychism" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-boundary-problem" -> "concept-unity-of-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1714,6 +1742,10 @@ digraph web {
   "concept-postdiction" -> "concept-time-represented-vs-time-of-representing" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-postdiction" -> "concept-unity-of-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-primary-intension" -> "concept-secondary-intension" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-rationalism" -> "concept-epistemology" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-rationalism" -> "concept-knowledge" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-rationalist-movement" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-rationalist-movement" -> "concept-unawareness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-reduction" -> "concept-multiple-realizability" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-reduction" -> "concept-supervenience" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-rendering-test" -> "concept-hard-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
@@ -1729,6 +1761,7 @@ digraph web {
   "concept-time-represented-vs-time-of-representing" -> "concept-content-vehicle-distinction" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-time-represented-vs-time-of-representing" -> "concept-postdiction" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-turing-test" -> "concept-functionalism" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
+  "concept-unawareness" -> "concept-bayesian-inference" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-unity-of-consciousness" -> "concept-binding-problem" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-unity-of-consciousness" -> "concept-consciousness" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];
   "concept-unobservability-in-principle" -> "concept-first-person-access" [color="#cccccc", style="dotted", arrowhead="none", penwidth="0.6", tooltip="uses_concept"];

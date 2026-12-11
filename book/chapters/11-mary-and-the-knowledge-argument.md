@@ -52,6 +52,10 @@ entries:
       - claim-snapshot-test-first-encounter-learning
       - claim-phenomenal-knowledge-needs-lasting-vehicle
       - claim-phenomenal-knowledge-present-or-historical
+  - argument-mary-awareness-growth:
+      - claim-mary-cannot-entertain-phenomenal-red-thoughts
+      - claim-conditionalization-cannot-model-awareness-growth
+      - claim-mary-gain-is-awareness-growth
   - claim-mary-gain-depends-on-prewiring
 ---
 
@@ -76,5 +80,6 @@ sight of red adds if everything relational about it could have been told to her 
 chapter closes by asking what Mary's surprise on release shows. Separating the ways a learner can
 know itself, from reading its own make-up to rewriting it, suggests that the surprise signals a
 representation still to be adjusted rather than a fact still unknown. Comparing Mary with a complete
-duplicate who never saw red then asks where her new knowledge could be kept, and the last entry asks
-how much there is to adjust, given how much of the colour pathway is wired before experience.
+duplicate who never saw red then asks where her new knowledge could be kept. A related argument treats her gain as *awareness growth*:
+before release she could not even frame the thought that her experience settles, so her learning is
+not an update on evidence. The last entry asks how much there is to adjust, given how much of the colour pathway is wired before experience.
