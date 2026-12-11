@@ -369,6 +369,9 @@
 - backlinks:
   - [argument-rejoinder-trivializes-strong-ai](arguments/rejoinder-trivializes-strong-ai.md) --responds_to-->
 
+## [argument-mary-awareness-growth](arguments/mary-awareness-growth.md)
+- type: argument | author: mishka | status: asserted
+
 ## [argument-mary-equivocation](arguments/mary-equivocation.md)
 - type: argument | author: churchland | status: asserted
 
@@ -739,6 +742,9 @@
 - backlinks:
   - [argument-consciousness-freewill-duality](arguments/consciousness-freewill-duality.md) --premise-->
 
+## [claim-averaged-catch-all-self-dilution](claims/averaged-catch-all-self-dilution.md)
+- type: claim | author: mishka | status: asserted
+
 ## [claim-behaviour-insufficient-for-mind](claims/behaviour-insufficient-for-mind.md)
 - type: claim | author: block | status: asserted
 - backlinks:
@@ -859,6 +865,11 @@
 - type: claim | author: mishka | status: asserted
 - backlinks:
   - [argument-conceivable-not-physically-realizable](arguments/conceivable-not-physically-realizable.md) --concludes-->
+
+## [claim-conditionalization-cannot-model-awareness-growth](claims/conditionalization-cannot-model-awareness-growth.md)
+- type: claim | author: earman | status: asserted
+- backlinks:
+  - [argument-mary-awareness-growth](arguments/mary-awareness-growth.md) --premise-->
 
 ## [claim-conscious-content-is-product-like](claims/conscious-content-is-product-like.md)
 - type: claim | author: mishka | status: asserted
@@ -1488,8 +1499,18 @@
 - backlinks:
   - [argument-llmary-relational-diagnosis](arguments/llmary-relational-diagnosis.md) --premise-->
 
+## [claim-mary-cannot-entertain-phenomenal-red-thoughts](claims/mary-cannot-entertain-phenomenal-red-thoughts.md)
+- type: claim | author: generic | status: asserted
+- backlinks:
+  - [argument-mary-awareness-growth](arguments/mary-awareness-growth.md) --premise-->
+
 ## [claim-mary-gain-depends-on-prewiring](claims/mary-gain-depends-on-prewiring.md)
 - type: claim | author: mishka | status: asserted
+
+## [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md)
+- type: claim | author: mishka | status: asserted
+- backlinks:
+  - [argument-mary-awareness-growth](arguments/mary-awareness-growth.md) --concludes-->
 
 ## [claim-mary-gains-abilities-not-facts](claims/mary-gains-abilities-not-facts.md)
 - type: claim | author: lewis | status: asserted
@@ -2289,12 +2310,26 @@
 - backlinks:
   - [argument-aoe2-anthropomorphism](arguments/aoe2-anthropomorphism.md) --uses_concept-->
 
+## [concept-approximate-bayesian-inference](concepts/approximate-bayesian-inference.md)
+- type: concept | author: generic | status: asserted
+
 ## [concept-basic-belief](concepts/basic-belief.md)
 - type: concept | author: generic | status: asserted
 - backlinks:
   - [claim-some-beliefs-are-basic](claims/some-beliefs-are-basic.md) --uses_concept-->
   - [position-commonsense-realism](positions/commonsense-realism.md) --uses_concept-->
   - [position-foundationalism](positions/foundationalism.md) --uses_concept-->
+
+## [concept-bayesian-inference](concepts/bayesian-inference.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [argument-mary-awareness-growth](arguments/mary-awareness-growth.md) --uses_concept-->
+  - [claim-averaged-catch-all-self-dilution](claims/averaged-catch-all-self-dilution.md) --uses_concept-->
+  - [claim-conditionalization-cannot-model-awareness-growth](claims/conditionalization-cannot-model-awareness-growth.md) --uses_concept-->
+  - [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md) --uses_concept-->
+  - [concept-approximate-bayesian-inference](concepts/approximate-bayesian-inference.md) --uses_concept-->
+  - [concept-rationalist-movement](concepts/rationalist-movement.md) --uses_concept-->
+  - [concept-unawareness](concepts/unawareness.md) --uses_concept-->
 
 ## [concept-binding-problem](concepts/binding-problem.md)
 - type: concept | author: generic | status: asserted
@@ -2505,6 +2540,9 @@
 
 ## [concept-epistemology](concepts/epistemology.md)
 - type: concept | author: generic | status: asserted
+- backlinks:
+  - [concept-bayesian-inference](concepts/bayesian-inference.md) --uses_concept-->
+  - [concept-rationalism](concepts/rationalism.md) --uses_concept-->
 
 ## [concept-explanatory-gap](concepts/explanatory-gap.md)
 - type: concept | author: levine | status: asserted
@@ -2883,6 +2921,7 @@
 - type: concept | author: generic | status: asserted
 - backlinks:
   - [concept-epistemology](concepts/epistemology.md) --uses_concept-->
+  - [concept-rationalism](concepts/rationalism.md) --uses_concept-->
 
 ## [concept-knowledge-argument](concepts/knowledge-argument.md)
 - type: concept | author: jackson | status: asserted
@@ -2896,6 +2935,7 @@
   - [argument-llmary-predicted-surprise](arguments/llmary-predicted-surprise.md) --uses_concept-->
   - [argument-llmary-relational-diagnosis](arguments/llmary-relational-diagnosis.md) --uses_concept-->
   - [argument-llmary-token-encounter](arguments/llmary-token-encounter.md) --uses_concept-->
+  - [argument-mary-awareness-growth](arguments/mary-awareness-growth.md) --uses_concept-->
   - [argument-mary-equivocation](arguments/mary-equivocation.md) --uses_concept-->
   - [argument-mary-misimagined](arguments/mary-misimagined.md) --uses_concept-->
   - [argument-mary-omniscience-unrealizable](arguments/mary-omniscience-unrealizable.md) --uses_concept-->
@@ -2905,7 +2945,9 @@
   - [argument-robodennett](arguments/robodennett.md) --uses_concept-->
   - [claim-knowing-what-its-like-is-grounded-concept](claims/knowing-what-its-like-is-grounded-concept.md) --uses_concept-->
   - [claim-mary-analogous-to-llmary](claims/mary-analogous-to-llmary.md) --uses_concept-->
+  - [claim-mary-cannot-entertain-phenomenal-red-thoughts](claims/mary-cannot-entertain-phenomenal-red-thoughts.md) --uses_concept-->
   - [claim-mary-gain-depends-on-prewiring](claims/mary-gain-depends-on-prewiring.md) --uses_concept-->
+  - [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md) --uses_concept-->
   - [claim-mary-gains-abilities-not-facts](claims/mary-gains-abilities-not-facts.md) --uses_concept-->
   - [claim-mary-gains-acquaintance](claims/mary-gains-acquaintance.md) --uses_concept-->
   - [claim-mary-gains-old-fact-new-guise](claims/mary-gains-old-fact-new-guise.md) --uses_concept-->
@@ -3223,6 +3265,12 @@
   - [position-panqualityism](positions/panqualityism.md) --uses_concept-->
   - [question-epistemic-access-to-experience](questions/epistemic-access-to-experience.md) --uses_concept-->
 
+## [concept-rationalism](concepts/rationalism.md)
+- type: concept | author: generic | status: asserted
+
+## [concept-rationalist-movement](concepts/rationalist-movement.md)
+- type: concept | author: generic | status: asserted
+
 ## [concept-reduction](concepts/reduction.md)
 - type: concept | author: generic | status: asserted
 - backlinks:
@@ -3325,6 +3373,16 @@
 
 ## [concept-turing-test](concepts/turing-test.md)
 - type: concept | author: turing | status: asserted
+
+## [concept-unawareness](concepts/unawareness.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [argument-mary-awareness-growth](arguments/mary-awareness-growth.md) --uses_concept-->
+  - [claim-averaged-catch-all-self-dilution](claims/averaged-catch-all-self-dilution.md) --uses_concept-->
+  - [claim-conditionalization-cannot-model-awareness-growth](claims/conditionalization-cannot-model-awareness-growth.md) --uses_concept-->
+  - [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md) --uses_concept-->
+  - [concept-approximate-bayesian-inference](concepts/approximate-bayesian-inference.md) --uses_concept-->
+  - [concept-rationalist-movement](concepts/rationalist-movement.md) --uses_concept-->
 
 ## [concept-unity-of-consciousness](concepts/unity-of-consciousness.md)
 - type: concept | author: generic | status: asserted
@@ -3716,6 +3774,7 @@
 - type: question | author: generic | status: asserted
 - backlinks:
   - [claim-mary-gain-depends-on-prewiring](claims/mary-gain-depends-on-prewiring.md) --answers-->
+  - [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md) --answers-->
   - [claim-mary-gains-abilities-not-facts](claims/mary-gains-abilities-not-facts.md) --answers-->
   - [claim-mary-gains-acquaintance](claims/mary-gains-acquaintance.md) --answers-->
   - [claim-mary-gains-old-fact-new-guise](claims/mary-gains-old-fact-new-guise.md) --answers-->
@@ -3787,6 +3846,9 @@
 ## [source-baron-colyvan-ripley-2017](sources/baron-colyvan-ripley-2017.md)
 - type: source | author: mishka | status: asserted
 
+## [source-bayes-1763](sources/bayes-1763.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-bayne-2010](sources/bayne-2010.md)
 - type: source | author: mishka | status: asserted
 
@@ -3821,6 +3883,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-bennett-hacker-2003](sources/bennett-hacker-2003.md)
+- type: source | author: mishka | status: asserted
+
+## [source-berk-1966](sources/berk-1966.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-berkeley-1710](sources/berkeley-1710.md)
@@ -3869,6 +3934,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-bostrom-2014](sources/bostrom-2014.md)
+- type: source | author: mishka | status: asserted
+
+## [source-bradley-2017](sources/bradley-2017.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-brentano-1874](sources/brentano-1874.md)
@@ -3958,6 +4026,9 @@
 ## [source-chomsky-2000](sources/chomsky-2000.md)
 - type: source | author: mishka | status: asserted
 
+## [source-chung-2023](sources/chung-2023.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-churchland-1981](sources/churchland-1981.md)
 - type: source | author: mishka | status: asserted
 
@@ -4006,6 +4077,9 @@
 ## [source-cooper-1990](sources/cooper-1990.md)
 - type: source | author: mishka | status: asserted
 
+## [source-cooper-1990-complexity](sources/cooper-1990-complexity.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-corbett-2012](sources/corbett-2012.md)
 - type: source | author: mishka | status: asserted
 
@@ -4027,6 +4101,9 @@
 ## [source-cullmann-1958](sources/cullmann-1958.md)
 - type: source | author: mishka | status: asserted
 
+## [source-dagum-luby-1993](sources/dagum-luby-1993.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-davidson-1970](sources/davidson-1970.md)
 - type: source | author: mishka | status: asserted
 
@@ -4034,6 +4111,12 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-davidson-1993](sources/davidson-1993.md)
+- type: source | author: mishka | status: asserted
+
+## [source-dayan-1995](sources/dayan-1995.md)
+- type: source | author: mishka | status: asserted
+
+## [source-de-canson-2024](sources/de-canson-2024.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-dehaene-lambertz-2002](sources/dehaene-lambertz-2002.md)
@@ -4093,6 +4176,9 @@
 ## [source-dewynter-2026](sources/dewynter-2026.md)
 - type: source | author: mishka | status: asserted
 
+## [source-dhariwal-nichol-2021](sources/dhariwal-nichol-2021.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-doerig-2019](sources/doerig-2019.md)
 - type: source | author: mishka | status: asserted
 
@@ -4120,7 +4206,13 @@
 ## [source-eagleman-sejnowski-2000](sources/eagleman-sejnowski-2000.md)
 - type: source | author: mishka | status: asserted
 
+## [source-earman-1992](sources/earman-1992.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-eddington-1928](sources/eddington-1928.md)
+- type: source | author: mishka | status: asserted
+
+## [source-efron-2011](sources/efron-2011.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-elisabeth-1643](sources/elisabeth-1643.md)
@@ -4183,6 +4275,9 @@
 ## [source-friston-2010](sources/friston-2010.md)
 - type: source | author: mishka | status: asserted
 
+## [source-galef-2021](sources/galef-2021.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-gambarian](sources/gambarian.md)
 - type: source | author: mishka | status: asserted
 
@@ -4193,6 +4288,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-geldard-sherrick-1972](sources/geldard-sherrick-1972.md)
+- type: source | author: mishka | status: asserted
+
+## [source-gershman-goodman-2014](sources/gershman-goodman-2014.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-gertler-2011](sources/gertler-2011.md)
@@ -4208,6 +4306,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-girard-1987](sources/girard-1987.md)
+- type: source | author: mishka | status: asserted
+
+## [source-glymour-1980](sources/glymour-1980.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-godfrey-smith-2009](sources/godfrey-smith-2009.md)
@@ -4303,6 +4404,9 @@
 ## [source-hirstein-2005](sources/hirstein-2005.md)
 - type: source | author: mishka | status: asserted
 
+## [source-ho-2020](sources/ho-2020.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-hoffman-2008](sources/hoffman-2008.md)
 - type: source | author: mishka | status: asserted
 
@@ -4331,6 +4435,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-huxley-1874](sources/huxley-1874.md)
+- type: source | author: mishka | status: asserted
+
+## [source-hyvarinen-2005](sources/hyvarinen-2005.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-isvarakrsna-samkhyakarika](sources/isvarakrsna-samkhyakarika.md)
@@ -4375,6 +4482,9 @@
 ## [source-jaynes-1976](sources/jaynes-1976.md)
 - type: source | author: mishka | status: asserted
 
+## [source-jordan-1999](sources/jordan-1999.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-kadavath-2022](sources/kadavath-2022.md)
 - type: source | author: mishka | status: asserted
 
@@ -4382,6 +4492,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-kant-1781](sources/kant-1781.md)
+- type: source | author: mishka | status: asserted
+
+## [source-karni-viero-2013](sources/karni-viero-2013.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-kastrup-2019](sources/kastrup-2019.md)
@@ -4400,6 +4513,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-kim-2005](sources/kim-2005.md)
+- type: source | author: mishka | status: asserted
+
+## [source-kingma-welling-2014](sources/kingma-welling-2014.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-koch-massimini-boly-tononi-2016](sources/koch-massimini-boly-tononi-2016.md)
@@ -4447,6 +4563,9 @@
 ## [source-leibniz-monadology](sources/leibniz-monadology.md)
 - type: source | author: mishka | status: asserted
 
+## [source-leibniz-new-essays](sources/leibniz-new-essays.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-lem](sources/lem.md)
 - type: source | author: mishka | status: asserted
 
@@ -4478,6 +4597,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-libet-1985](sources/libet-1985.md)
+- type: source | author: mishka | status: asserted
+
+## [source-lieder-griffiths-2020](sources/lieder-griffiths-2020.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-lindsey-biology-2025](sources/lindsey-biology-2025.md)
@@ -4553,6 +4675,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-merrill-sabharwal-2024](sources/merrill-sabharwal-2024.md)
+- type: source | author: mishka | status: asserted
+
+## [source-metropolis-1953](sources/metropolis-1953.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-metzinger-2003](sources/metzinger-2003.md)
@@ -4654,6 +4779,9 @@
 ## [source-pauli-jung-1955](sources/pauli-jung-1955.md)
 - type: source | author: mishka | status: asserted
 
+## [source-pearl-1988](sources/pearl-1988.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-peirce-1878](sources/peirce-1878.md)
 - type: source | author: mishka | status: asserted
 
@@ -4679,6 +4807,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-place-1956](sources/place-1956.md)
+- type: source | author: mishka | status: asserted
+
+## [source-plato-meno](sources/plato-meno.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-plato-phaedo](sources/plato-phaedo.md)
@@ -4726,6 +4857,9 @@
 ## [source-ramsey-1926](sources/ramsey-1926.md)
 - type: source | author: mishka | status: asserted
 
+## [source-ramsey-1931](sources/ramsey-1931.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-rao-eagleman-sejnowski-2001](sources/rao-eagleman-sejnowski-2001.md)
 - type: source | author: mishka | status: asserted
 
@@ -4766,6 +4900,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-rumbelow-watkins-2023](sources/rumbelow-watkins-2023.md)
+- type: source | author: mishka | status: asserted
+
+## [source-rumsfeld-2002](sources/rumsfeld-2002.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-russell-1908](sources/russell-1908.md)
@@ -4870,6 +5007,9 @@
 ## [source-sep-epistemology](sources/sep-epistemology.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-epistemology-bayesian](sources/sep-epistemology-bayesian.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-ibn-sina](sources/sep-ibn-sina.md)
 - type: source | author: mishka | status: asserted
 
@@ -4924,6 +5064,9 @@
 ## [source-sep-qualia-inverted](sources/sep-qualia-inverted.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-rationalism-empiricism](sources/sep-rationalism-empiricism.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-russellian-monism](sources/sep-russellian-monism.md)
 - type: source | author: mishka | status: asserted
 
@@ -4951,6 +5094,9 @@
 ## [source-shankara-brahmasutra](sources/shankara-brahmasutra.md)
 - type: source | author: mishka | status: asserted
 
+## [source-shimony-1970](sources/shimony-1970.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-shoemaker-1963](sources/shoemaker-1963.md)
 - type: source | author: mishka | status: asserted
 
@@ -4975,6 +5121,12 @@
 ## [source-smart-1959](sources/smart-1959.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sohl-dickstein-2015](sources/sohl-dickstein-2015.md)
+- type: source | author: mishka | status: asserted
+
+## [source-song-2021](sources/song-2021.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sosa-1984](sources/sosa-1984.md)
 - type: source | author: mishka | status: asserted
 
@@ -4994,6 +5146,12 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-stanley-williamson-2001](sources/stanley-williamson-2001.md)
+- type: source | author: mishka | status: asserted
+
+## [source-steele-stefansson-2021](sources/steele-stefansson-2021.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sterkenburg-de-heide-2022](sources/sterkenburg-de-heide-2022.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-stoljar-2001](sources/stoljar-2001.md)
@@ -5098,6 +5256,9 @@
 ## [source-vasubandhu-vimsatika](sources/vasubandhu-vimsatika.md)
 - type: source | author: mishka | status: asserted
 
+## [source-vincent-2011](sources/vincent-2011.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-vold-2015](sources/vold-2015.md)
 - type: source | author: mishka | status: asserted
 
@@ -5117,6 +5278,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-wei-2022-cot](sources/wei-2022-cot.md)
+- type: source | author: mishka | status: asserted
+
+## [source-wenmackers-romeijn-2016](sources/wenmackers-romeijn-2016.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-wheeler-1990](sources/wheeler-1990.md)
@@ -5156,6 +5320,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-yudkowsky-2008](sources/yudkowsky-2008.md)
+- type: source | author: mishka | status: asserted
+
+## [source-yudkowsky-2015](sources/yudkowsky-2015.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-zimmerman-1999](sources/zimmerman-1999.md)

@@ -114,6 +114,13 @@ One utterance is not one node.
     you relied on by URL via a `source` node. If you genuinely cannot pin down the source, flag it for the user rather than
     invent one. This applies to encyclopedify conversions too: surfacing a named attribution that
     lacks a source is part of bringing an entry up to standard.
+
+    **Local copies and the needed-literature list.** For every source you cite, try to save a local
+    copy in `external/` (topic folder, `Title -- Author -- Year.ext`, with a `.txt` conversion beside
+    it). If you cannot obtain one (paywall, print-only book, failed download), add the work to
+    `needed-literature.md` as an unticked `- [ ]` item. The list is the user's personal task tracker: it is gitignored and must never be committed. Whenever you *do* obtain a work that is on the
+    list (whether you fetched it or the user dropped it into `external/`), tick it `- [x]` and note its
+    local path, so nobody goes looking for it twice. Never delete entries; tick them.
 11. New nodes should be created in enencyclopedia form.
 
 ## Where things live

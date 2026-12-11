@@ -28,3 +28,6 @@ AGENTS.md
 # the fetched data (raw HTML, parsed entries, embeddings) is copyrighted, for private research only,
 # and never committed.
 sep/data/
+
+# personal acquisition tracker (see CLAUDE.md rule 10); local only, never commit
+needed-literature.md
