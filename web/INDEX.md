@@ -46,6 +46,9 @@
   - [argument-trained-mimicry-rival](arguments/trained-mimicry-rival.md) --attacks-->
   - [argument-trained-mimicry-rival](arguments/trained-mimicry-rival.md) --responds_to-->
 
+## [argument-benacerraf-dilemma](arguments/benacerraf-dilemma.md)
+- type: argument | author: benacerraf | status: asserted
+
 ## [argument-bike-rider-learns-facts](arguments/bike-rider-learns-facts.md)
 - type: argument | author: stanley | status: asserted
 
@@ -208,6 +211,9 @@
 ## [argument-feel-is-the-watching-not-an-unwatched-difference](arguments/feel-is-the-watching-not-an-unwatched-difference.md)
 - type: argument | author: searle | status: asserted
 
+## [argument-field-nominalization](arguments/field-nominalization.md)
+- type: argument | author: field | status: asserted
+
 ## [argument-finite-self-model-incomplete](arguments/finite-self-model-incomplete.md)
 - type: argument | author: mishka | status: asserted
 
@@ -260,6 +266,11 @@
 
 ## [argument-indexical-reply](arguments/indexical-reply.md)
 - type: argument | author: perry | status: asserted
+
+## [argument-indispensability](arguments/indispensability.md)
+- type: argument | author: putnam | status: asserted
+- backlinks:
+  - [argument-field-nominalization](arguments/field-nominalization.md) --responds_to-->
 
 ## [argument-ingressing-minds](arguments/ingressing-minds.md)
 - type: argument | author: levin | status: contested
@@ -636,6 +647,11 @@
 ## [character-sophia](characters/sophia.md)
 - type: character | author: sophia | status: asserted
 
+## [claim-abstract-objects-causally-inert](claims/abstract-objects-causally-inert.md)
+- type: claim | author: generic | status: asserted
+- backlinks:
+  - [argument-benacerraf-dilemma](arguments/benacerraf-dilemma.md) --premise-->
+
 ## [claim-access-functional-signature](claims/access-functional-signature.md)
 - type: claim | author: generic | status: asserted
 - backlinks:
@@ -733,6 +749,11 @@
 - type: claim | author: dewynter | status: asserted
 - backlinks:
   - [argument-aoe2-anthropomorphism](arguments/aoe2-anthropomorphism.md) --premise-->
+
+## [claim-arithmetic-reducible-to-logic](claims/arithmetic-reducible-to-logic.md)
+- type: claim | author: frege | status: asserted
+- backlinks:
+  - [position-logicism](positions/logicism.md) --commits_to-->
 
 ## [claim-armchair-theories-need-not-be-speculative](claims/armchair-theories-need-not-be-speculative.md)
 - type: claim | author: vasilyev | status: asserted
@@ -1214,6 +1235,11 @@
   - [argument-agent-causation-certificate](arguments/agent-causation-certificate.md) --premise-->
   - [argument-unwarrantable-zombie-premise](arguments/unwarrantable-zombie-premise.md) --premise-->
 
+## [claim-ideal-mathematics-formal-instrument](claims/ideal-mathematics-formal-instrument.md)
+- type: claim | author: hilbert | status: asserted
+- backlinks:
+  - [position-formalism-mathematics](positions/formalism-mathematics.md) --commits_to-->
+
 ## [claim-identity-is-biological-continuity](claims/identity-is-biological-continuity.md)
 - type: claim | author: olson | status: contested
 - backlinks:
@@ -1270,8 +1296,18 @@
   - [argument-olympia](arguments/olympia.md) --premise-->
   - [argument-olympia-trace-specialization](arguments/olympia-trace-specialization.md) --premise-->
 
+## [claim-impredicative-definitions-illegitimate](claims/impredicative-definitions-illegitimate.md)
+- type: claim | author: russell | status: asserted
+- backlinks:
+  - [position-predicativism](positions/predicativism.md) --commits_to-->
+
 ## [claim-incentives-require-alternatives](claims/incentives-require-alternatives.md)
 - type: claim | author: mishka | status: asserted
+
+## [claim-indispensable-entities-ought-to-be-believed](claims/indispensable-entities-ought-to-be-believed.md)
+- type: claim | author: quine | status: asserted
+- backlinks:
+  - [argument-indispensability](arguments/indispensability.md) --premise-->
 
 ## [claim-ingressing-pattern-idle-or-realized](claims/ingressing-pattern-idle-or-realized.md)
 - type: claim | author: mishka | status: asserted
@@ -1401,6 +1437,11 @@
 - type: claim | author: beaton | status: asserted
 - backlinks:
   - [argument-robodennett](arguments/robodennett.md) --premise-->
+
+## [claim-knowledge-requires-causal-contact](claims/knowledge-requires-causal-contact.md)
+- type: claim | author: goldman | status: asserted
+- backlinks:
+  - [argument-benacerraf-dilemma](arguments/benacerraf-dilemma.md) --premise-->
 
 ## [claim-knowledge-without-noncircular-proof](claims/knowledge-without-noncircular-proof.md)
 - type: claim | author: generic | status: asserted
@@ -1573,12 +1614,56 @@
 - backlinks:
   - [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md) --premise-->
 
+## [claim-mathematical-frameworks-invented-consequences-discovered](claims/mathematical-frameworks-invented-consequences-discovered.md)
+- type: claim | author: hersh | status: asserted
+- backlinks:
+  - [position-mathematical-social-constructivism](positions/mathematical-social-constructivism.md) --commits_to-->
+
+## [claim-mathematical-intuition-perception-like](claims/mathematical-intuition-perception-like.md)
+- type: claim | author: godel | status: asserted
+
+## [claim-mathematical-objects-do-not-exist](claims/mathematical-objects-do-not-exist.md)
+- type: claim | author: field | status: asserted
+- backlinks:
+  - [position-mathematical-fictionalism](positions/mathematical-fictionalism.md) --commits_to-->
+
+## [claim-mathematical-objects-exist](claims/mathematical-objects-exist.md)
+- type: claim | author: frege | status: asserted
+- backlinks:
+  - [argument-indispensability](arguments/indispensability.md) --concludes-->
+  - [position-formalism-mathematics](positions/formalism-mathematics.md) --rejects-->
+  - [position-mathematical-fictionalism](positions/mathematical-fictionalism.md) --rejects-->
+  - [position-mathematical-platonism](positions/mathematical-platonism.md) --commits_to-->
+
+## [claim-mathematical-objects-mind-independent](claims/mathematical-objects-mind-independent.md)
+- type: claim | author: generic | status: asserted
+- backlinks:
+  - [position-intuitionism](positions/intuitionism.md) --rejects-->
+  - [position-mathematical-platonism](positions/mathematical-platonism.md) --commits_to-->
+  - [position-mathematical-social-constructivism](positions/mathematical-social-constructivism.md) --rejects-->
+
 ## [claim-mathematics-breaches-causal-closure](claims/mathematics-breaches-causal-closure.md)
 - type: claim | author: levin | status: contested
 - backlinks:
   - [argument-explanation-not-causation](arguments/explanation-not-causation.md) --attacks-->
   - [argument-ingressing-minds](arguments/ingressing-minds.md) --premise-->
   - [argument-mathematics-breaks-closure](arguments/mathematics-breaks-closure.md) --concludes-->
+
+## [claim-mathematics-indispensable-to-science](claims/mathematics-indispensable-to-science.md)
+- type: claim | author: putnam | status: asserted
+- backlinks:
+  - [argument-field-nominalization](arguments/field-nominalization.md) --attacks-->
+  - [argument-indispensability](arguments/indispensability.md) --premise-->
+
+## [claim-mathematics-is-about-structures](claims/mathematics-is-about-structures.md)
+- type: claim | author: generic | status: asserted
+- backlinks:
+  - [position-mathematical-structuralism](positions/mathematical-structuralism.md) --commits_to-->
+
+## [claim-mathematics-is-mental-construction](claims/mathematics-is-mental-construction.md)
+- type: claim | author: brouwer | status: asserted
+- backlinks:
+  - [position-intuitionism](positions/intuitionism.md) --commits_to-->
 
 ## [claim-meaning-constituted-by-dispositions](claims/meaning-constituted-by-dispositions.md)
 - type: claim | author: generic | status: asserted
@@ -1847,6 +1932,11 @@
 - backlinks:
   - [argument-relevance-filter-regress](arguments/relevance-filter-regress.md) --premise-->
 
+## [claim-platonist-mathematical-knowledge-inexplicable](claims/platonist-mathematical-knowledge-inexplicable.md)
+- type: claim | author: benacerraf | status: asserted
+- backlinks:
+  - [argument-benacerraf-dilemma](arguments/benacerraf-dilemma.md) --concludes-->
+
 ## [claim-posing-the-gap-requires-access](claims/posing-the-gap-requires-access.md)
 - type: claim | author: mishka | status: asserted
 - backlinks:
@@ -1974,6 +2064,11 @@
   - [argument-dense-china-brain-regress](arguments/dense-china-brain-regress.md) --attacks-->
   - [argument-organisational-grain-dissolves-dilemma](arguments/organisational-grain-dissolves-dilemma.md) --premise-->
   - [character-mu-043](characters/mu-043.md) --commits_to-->
+
+## [claim-science-can-be-nominalized](claims/science-can-be-nominalized.md)
+- type: claim | author: field | status: asserted
+- backlinks:
+  - [argument-field-nominalization](arguments/field-nominalization.md) --premise-->
 
 ## [claim-self-explanation-gap-can-be-architectural](claims/self-explanation-gap-can-be-architectural.md)
 - type: claim | author: mishka | status: contested
@@ -2236,6 +2331,22 @@
 - type: claim | author: mishka | status: asserted
 - backlinks:
   - [argument-unwarrantable-zombie-premise](arguments/unwarrantable-zombie-premise.md) --concludes-->
+
+## [concept-abstract-object](concepts/abstract-object.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [argument-benacerraf-dilemma](arguments/benacerraf-dilemma.md) --uses_concept-->
+  - [argument-field-nominalization](arguments/field-nominalization.md) --uses_concept-->
+  - [argument-indispensability](arguments/indispensability.md) --uses_concept-->
+  - [claim-abstract-objects-causally-inert](claims/abstract-objects-causally-inert.md) --uses_concept-->
+  - [claim-mathematical-intuition-perception-like](claims/mathematical-intuition-perception-like.md) --uses_concept-->
+  - [claim-mathematical-objects-do-not-exist](claims/mathematical-objects-do-not-exist.md) --uses_concept-->
+  - [claim-mathematical-objects-exist](claims/mathematical-objects-exist.md) --uses_concept-->
+  - [claim-mathematical-objects-mind-independent](claims/mathematical-objects-mind-independent.md) --uses_concept-->
+  - [claim-platonist-mathematical-knowledge-inexplicable](claims/platonist-mathematical-knowledge-inexplicable.md) --uses_concept-->
+  - [position-mathematical-fictionalism](positions/mathematical-fictionalism.md) --uses_concept-->
+  - [position-mathematical-platonism](positions/mathematical-platonism.md) --uses_concept-->
+  - [question-mathematics-invented-or-discovered](questions/mathematics-invented-or-discovered.md) --uses_concept-->
 
 ## [concept-access-consciousness](concepts/access-consciousness.md)
 - type: concept | author: block | status: asserted
@@ -2503,6 +2614,9 @@
   - [position-psychological-continuity-theory](positions/psychological-continuity-theory.md) --uses_concept-->
   - [question-onset-of-consciousness](questions/onset-of-consciousness.md) --uses_concept-->
   - [question-personal-identity](questions/personal-identity.md) --uses_concept-->
+
+## [concept-creativity](concepts/creativity.md)
+- type: concept | author: generic | status: asserted
 
 ## [concept-criterion-gaming](concepts/criterion-gaming.md)
 - type: concept | author: mishka | status: asserted
@@ -2787,6 +2901,7 @@
 - type: concept | author: wallas | status: asserted
 - backlinks:
   - [claim-omission-is-not-confabulation](claims/omission-is-not-confabulation.md) --uses_concept-->
+  - [concept-creativity](concepts/creativity.md) --uses_concept-->
 
 ## [concept-instrumental-convergence](concepts/instrumental-convergence.md)
 - type: concept | author: omohundro | status: asserted
@@ -2922,6 +3037,8 @@
 ## [concept-knowledge](concepts/knowledge.md)
 - type: concept | author: generic | status: asserted
 - backlinks:
+  - [argument-benacerraf-dilemma](arguments/benacerraf-dilemma.md) --uses_concept-->
+  - [claim-knowledge-requires-causal-contact](claims/knowledge-requires-causal-contact.md) --uses_concept-->
   - [concept-epistemology](concepts/epistemology.md) --uses_concept-->
   - [concept-rationalism](concepts/rationalism.md) --uses_concept-->
 
@@ -3075,6 +3192,7 @@
 - type: concept | author: generic | status: asserted
 - backlinks:
   - [concept-ontology](concepts/ontology.md) --uses_concept-->
+  - [concept-realism-anti-realism](concepts/realism-anti-realism.md) --uses_concept-->
 
 ## [concept-mind-body-problem](concepts/mind-body-problem.md)
 - type: concept | author: generic | status: asserted
@@ -3127,7 +3245,9 @@
 ## [concept-ontology](concepts/ontology.md)
 - type: concept | author: generic | status: asserted
 - backlinks:
+  - [concept-abstract-object](concepts/abstract-object.md) --uses_concept-->
   - [concept-metaphysics](concepts/metaphysics.md) --uses_concept-->
+  - [concept-realism-anti-realism](concepts/realism-anti-realism.md) --uses_concept-->
 
 ## [concept-order-of-representation](concepts/order-of-representation.md)
 - type: concept | author: generic | status: asserted
@@ -3281,6 +3401,16 @@
 ## [concept-rationalist-movement](concepts/rationalist-movement.md)
 - type: concept | author: generic | status: asserted
 
+## [concept-realism-anti-realism](concepts/realism-anti-realism.md)
+- type: concept | author: generic | status: asserted
+- backlinks:
+  - [claim-mathematical-objects-mind-independent](claims/mathematical-objects-mind-independent.md) --uses_concept-->
+  - [concept-creativity](concepts/creativity.md) --uses_concept-->
+  - [position-intuitionism](positions/intuitionism.md) --uses_concept-->
+  - [position-mathematical-platonism](positions/mathematical-platonism.md) --uses_concept-->
+  - [position-mathematical-social-constructivism](positions/mathematical-social-constructivism.md) --uses_concept-->
+  - [question-mathematics-invented-or-discovered](questions/mathematics-invented-or-discovered.md) --uses_concept-->
+
 ## [concept-reduction](concepts/reduction.md)
 - type: concept | author: generic | status: asserted
 - backlinks:
@@ -3392,6 +3522,7 @@
   - [claim-conditionalization-cannot-model-awareness-growth](claims/conditionalization-cannot-model-awareness-growth.md) --uses_concept-->
   - [claim-mary-gain-is-awareness-growth](claims/mary-gain-is-awareness-growth.md) --uses_concept-->
   - [concept-approximate-bayesian-inference](concepts/approximate-bayesian-inference.md) --uses_concept-->
+  - [concept-creativity](concepts/creativity.md) --uses_concept-->
   - [concept-problem-of-new-theory](concepts/problem-of-new-theory.md) --uses_concept-->
   - [concept-rationalist-movement](concepts/rationalist-movement.md) --uses_concept-->
 
@@ -3416,6 +3547,9 @@
   - [claim-introspective-acquaintance-is-datum](claims/introspective-acquaintance-is-datum.md) --uses_concept-->
   - [question-acquaintance-datum-or-representation](questions/acquaintance-datum-or-representation.md) --uses_concept-->
   - [question-epistemic-access-to-experience](questions/epistemic-access-to-experience.md) --uses_concept-->
+
+## [concept-unreasonable-effectiveness](concepts/unreasonable-effectiveness.md)
+- type: concept | author: wigner | status: asserted
 
 ## [concept-validity](concepts/validity.md)
 - type: concept | author: generic | status: asserted
@@ -3494,6 +3628,9 @@
 ## [position-fallibilism](positions/fallibilism.md)
 - type: position | author: popper | status: asserted
 
+## [position-formalism-mathematics](positions/formalism-mathematics.md)
+- type: position | author: hilbert | status: asserted
+
 ## [position-foundationalism](positions/foundationalism.md)
 - type: position | author: generic | status: asserted
 
@@ -3530,7 +3667,25 @@
 ## [position-intermediate-level-theory](positions/intermediate-level-theory.md)
 - type: position | author: jackendoff | status: asserted
 
+## [position-intuitionism](positions/intuitionism.md)
+- type: position | author: brouwer | status: asserted
+
 ## [position-libertarianism](positions/libertarianism.md)
+- type: position | author: generic | status: asserted
+
+## [position-logicism](positions/logicism.md)
+- type: position | author: frege | status: asserted
+
+## [position-mathematical-fictionalism](positions/mathematical-fictionalism.md)
+- type: position | author: field | status: asserted
+
+## [position-mathematical-platonism](positions/mathematical-platonism.md)
+- type: position | author: frege | status: asserted
+
+## [position-mathematical-social-constructivism](positions/mathematical-social-constructivism.md)
+- type: position | author: hersh | status: asserted
+
+## [position-mathematical-structuralism](positions/mathematical-structuralism.md)
 - type: position | author: generic | status: asserted
 
 ## [position-mysterianism](positions/mysterianism.md)
@@ -3553,6 +3708,9 @@
 
 ## [position-physicalism](positions/physicalism.md)
 - type: position | author: generic | status: asserted
+
+## [position-predicativism](positions/predicativism.md)
+- type: position | author: weyl | status: asserted
 
 ## [position-property-dualism](positions/property-dualism.md)
 - type: position | author: generic | status: asserted
@@ -3709,6 +3867,18 @@
 - type: question | author: mishka | status: contested
 - backlinks:
   - [claim-ai-own-hard-problem](claims/ai-own-hard-problem.md) --answers-->
+
+## [question-mathematics-invented-or-discovered](questions/mathematics-invented-or-discovered.md)
+- type: question | author: generic | status: asserted
+- backlinks:
+  - [position-formalism-mathematics](positions/formalism-mathematics.md) --answers-->
+  - [position-intuitionism](positions/intuitionism.md) --answers-->
+  - [position-logicism](positions/logicism.md) --answers-->
+  - [position-mathematical-fictionalism](positions/mathematical-fictionalism.md) --answers-->
+  - [position-mathematical-platonism](positions/mathematical-platonism.md) --answers-->
+  - [position-mathematical-social-constructivism](positions/mathematical-social-constructivism.md) --answers-->
+  - [position-mathematical-structuralism](positions/mathematical-structuralism.md) --answers-->
+  - [position-predicativism](positions/predicativism.md) --answers-->
 
 ## [question-mental-causation](questions/mental-causation.md)
 - type: question | author: generic | status: asserted
@@ -3881,6 +4051,12 @@
 ## [source-bekenstein-1973](sources/bekenstein-1973.md)
 - type: source | author: mishka | status: asserted
 
+## [source-benacerraf-1965](sources/benacerraf-1965.md)
+- type: source | author: mishka | status: asserted
+
+## [source-benacerraf-1973](sources/benacerraf-1973.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-bender-2021](sources/bender-2021.md)
 - type: source | author: mishka | status: asserted
 
@@ -3935,6 +4111,9 @@
 ## [source-block-stalnaker-1999](sources/block-stalnaker-1999.md)
 - type: source | author: mishka | status: asserted
 
+## [source-boden-2004](sources/boden-2004.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-boltzmann-1877](sources/boltzmann-1877.md)
 - type: source | author: mishka | status: asserted
 
@@ -3959,6 +4138,9 @@
 ## [source-broad-1925](sources/broad-1925.md)
 - type: source | author: mishka | status: asserted
 
+## [source-brouwer-1913](sources/brouwer-1913.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-brown-2020](sources/brown-2020.md)
 - type: source | author: mishka | status: asserted
 
@@ -3966,6 +4148,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-byrne-2018](sources/byrne-2018.md)
+- type: source | author: mishka | status: asserted
+
+## [source-campbell-1960](sources/campbell-1960.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-carnap-1950](sources/carnap-1950.md)
@@ -4211,6 +4396,9 @@
 ## [source-du-bois-reymond-1872](sources/du-bois-reymond-1872.md)
 - type: source | author: mishka | status: asserted
 
+## [source-dummett-1978](sources/dummett-1978.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-dung-2022](sources/dung-2022.md)
 - type: source | author: mishka | status: asserted
 
@@ -4256,6 +4444,12 @@
 ## [source-fekete-2016](sources/fekete-2016.md)
 - type: source | author: mishka | status: asserted
 
+## [source-feuerbach-1841](sources/feuerbach-1841.md)
+- type: source | author: mishka | status: asserted
+
+## [source-field-1980](sources/field-1980.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-fischer-ravizza-1998](sources/fischer-ravizza-1998.md)
 - type: source | author: mishka | status: asserted
 
@@ -4284,6 +4478,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-frankish-2016](sources/frankish-2016.md)
+- type: source | author: mishka | status: asserted
+
+## [source-frege-1884](sources/frege-1884.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-friston-2010](sources/friston-2010.md)
@@ -4328,6 +4525,9 @@
 ## [source-glymour-1980](sources/glymour-1980.md)
 - type: source | author: mishka | status: asserted
 
+## [source-godel-1964](sources/godel-1964.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-godfrey-smith-2009](sources/godfrey-smith-2009.md)
 - type: source | author: mishka | status: asserted
 
@@ -4347,6 +4547,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-goff-2020](sources/goff-2020.md)
+- type: source | author: mishka | status: asserted
+
+## [source-goldman-1967](sources/goldman-1967.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-goldman-1979](sources/goldman-1979.md)
@@ -4415,6 +4618,12 @@
 ## [source-hempel-1980](sources/hempel-1980.md)
 - type: source | author: mishka | status: asserted
 
+## [source-hersh-1997](sources/hersh-1997.md)
+- type: source | author: mishka | status: asserted
+
+## [source-hilbert-1926](sources/hilbert-1926.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-hillock-2011](sources/hillock-2011.md)
 - type: source | author: mishka | status: asserted
 
@@ -4443,6 +4652,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-howson-1991](sources/howson-1991.md)
+- type: source | author: mishka | status: asserted
+
+## [source-hume-1757](sources/hume-1757.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-hume-dialogues](sources/hume-dialogues.md)
@@ -4512,6 +4724,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-kant-1781](sources/kant-1781.md)
+- type: source | author: mishka | status: asserted
+
+## [source-kant-1790](sources/kant-1790.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-karni-viero-2013](sources/karni-viero-2013.md)
@@ -4653,6 +4868,12 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-mach-1914](sources/mach-1914.md)
+- type: source | author: mishka | status: asserted
+
+## [source-mackie-1977](sources/mackie-1977.md)
+- type: source | author: mishka | status: asserted
+
+## [source-maddy-1992](sources/maddy-1992.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-marjieh-2024](sources/marjieh-2024.md)
@@ -4859,6 +5080,9 @@
 ## [source-putnam-1967](sources/putnam-1967.md)
 - type: source | author: mishka | status: asserted
 
+## [source-putnam-1971](sources/putnam-1971.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-putnam-1975](sources/putnam-1975.md)
 - type: source | author: mishka | status: asserted
 
@@ -4886,7 +5110,13 @@
 ## [source-rcog-2010](sources/rcog-2010.md)
 - type: source | author: mishka | status: asserted
 
+## [source-reichenbach-1938](sources/reichenbach-1938.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-reid-1785](sources/reid-1785.md)
+- type: source | author: mishka | status: asserted
+
+## [source-resnik-1997](sources/resnik-1997.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-revonsuo-1999](sources/revonsuo-1999.md)
@@ -4929,6 +5159,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-russell-1911](sources/russell-1911.md)
+- type: source | author: mishka | status: asserted
+
+## [source-russell-1919](sources/russell-1919.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-russell-1921](sources/russell-1921.md)
@@ -4991,6 +5224,9 @@
 ## [source-sep-abhidharma](sources/sep-abhidharma.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-abstract-objects](sources/sep-abstract-objects.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-afterlife](sources/sep-afterlife.md)
 - type: source | author: mishka | status: asserted
 
@@ -5036,6 +5272,12 @@
 ## [source-sep-epistemology-bayesian](sources/sep-epistemology-bayesian.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-fictionalism-mathematics](sources/sep-fictionalism-mathematics.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-formalism-mathematics](sources/sep-formalism-mathematics.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-ibn-sina](sources/sep-ibn-sina.md)
 - type: source | author: mishka | status: asserted
 
@@ -5048,13 +5290,22 @@
 ## [source-sep-introspection](sources/sep-introspection.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-intuitionism](sources/sep-intuitionism.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-jaina-philosophy](sources/sep-jaina-philosophy.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-knowledge-analysis](sources/sep-knowledge-analysis.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-logicism](sources/sep-logicism.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-mathematics-explanation](sources/sep-mathematics-explanation.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-mathphil-indis](sources/sep-mathphil-indis.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-mental-causation](sources/sep-mental-causation.md)
@@ -5081,7 +5332,13 @@
 ## [source-sep-paradoxes-contemporary-logic](sources/sep-paradoxes-contemporary-logic.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-philosophy-mathematics](sources/sep-philosophy-mathematics.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-physicalism](sources/sep-physicalism.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-platonism-mathematics](sources/sep-platonism-mathematics.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-private-language](sources/sep-private-language.md)
@@ -5093,7 +5350,13 @@
 ## [source-sep-rationalism-empiricism](sources/sep-rationalism-empiricism.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-realism](sources/sep-realism.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-russellian-monism](sources/sep-russellian-monism.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sep-scientific-discovery](sources/sep-scientific-discovery.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sep-self-knowledge](sources/sep-self-knowledge.md)
@@ -5108,6 +5371,9 @@
 ## [source-sep-shankara](sources/sep-shankara.md)
 - type: source | author: mishka | status: asserted
 
+## [source-sep-structuralism-mathematics](sources/sep-structuralism-mathematics.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-sep-yogacara](sources/sep-yogacara.md)
 - type: source | author: mishka | status: asserted
 
@@ -5118,6 +5384,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-shankara-brahmasutra](sources/shankara-brahmasutra.md)
+- type: source | author: mishka | status: asserted
+
+## [source-shapiro-1997](sources/shapiro-1997.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-shimony-1970](sources/shimony-1970.md)
@@ -5145,6 +5414,9 @@
 - type: source | author: mishka | status: asserted
 
 ## [source-smart-1959](sources/smart-1959.md)
+- type: source | author: mishka | status: asserted
+
+## [source-sober-1993](sources/sober-1993.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-sohl-dickstein-2015](sources/sohl-dickstein-2015.md)
@@ -5315,7 +5587,13 @@
 ## [source-wenmackers-romeijn-2016](sources/wenmackers-romeijn-2016.md)
 - type: source | author: mishka | status: asserted
 
+## [source-weyl-1918](sources/weyl-1918.md)
+- type: source | author: mishka | status: asserted
+
 ## [source-wheeler-1990](sources/wheeler-1990.md)
+- type: source | author: mishka | status: asserted
+
+## [source-wigner-1960](sources/wigner-1960.md)
 - type: source | author: mishka | status: asserted
 
 ## [source-williamson-2000](sources/williamson-2000.md)
